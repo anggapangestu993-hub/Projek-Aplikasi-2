@@ -1,0 +1,2342 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering English: Panduan Strategis 180 Hari (A1/A2 → B2)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#152033',
+                            950: '#090d16',
+                        }
+                    },
+                    gridTemplateColumns: {
+                        '15': 'repeat(15, minmax(0, 1fr))',
+                        '20': 'repeat(20, minmax(0, 1fr))',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle scrollbars and print styles */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .tab-active {
+            background-color: #0f172a;
+            color: #ffffff;
+            box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.15);
+        }
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white !important; }
+            .shadow-sm, .shadow-md, .shadow-lg { box-shadow: none !important; }
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-slate-800 font-sans antialiased selection:bg-teal-600 selection:text-white">
+
+    <!-- Toast Notification Container (Replaces alert()) -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-sm"></div>
+
+    <!-- Top Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Brand -->
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-slate-900 to-teal-700 flex items-center justify-center text-white font-bold shadow-sm">
+                        180
+                    </div>
+                    <div>
+                        <span class="font-bold text-slate-900 tracking-tight text-sm sm:text-base block leading-tight">Mastering English</span>
+                        <span class="text-[11px] font-medium text-teal-700 uppercase tracking-wider block">Master Plan A1/A2 → B2</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-1">
+                    <a href="#executive-summary" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition">1. Visi & Sistem</a>
+                    <a href="#daily-missions" class="px-3 py-2 rounded-lg text-sm font-semibold text-teal-700 bg-teal-50/80 hover:bg-teal-100/80 transition flex items-center gap-1">
+                        <i data-lucide="target" class="w-3.5 h-3.5"></i> Misi Harian
+                    </a>
+                    <a href="#ebook-outline" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition">2. Struktur E-Book</a>
+                    <a href="#roadmap-24" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition">3. Roadmap 24 Minggu</a>
+                    <a href="#resource-toolkit" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition">4. Resource Toolkit</a>
+                    <a href="#troubleshooting" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition">5. Mitigasi Plateau</a>
+                    <div id="nav-autosave-badge" class="ml-1 px-2.5 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-semibold flex items-center gap-1.5" title="Progres belajar Anda tersimpan otomatis">
+                        <span id="nav-autosave-dot" class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                        <span id="nav-autosave-text">Auto-Save Aktif</span>
+                    </div>
+                    <a href="#tracker" class="ml-1.5 px-4 py-2 rounded-xl text-sm font-semibold bg-teal-600 text-white hover:bg-teal-700 transition shadow-sm flex items-center gap-1.5">
+                        <i data-lucide="check-square" class="w-4 h-4"></i> Tracker & KPI
+                    </a>
+                </nav>
+
+                <!-- Mobile Quick Jump -->
+                <div class="flex lg:hidden items-center gap-2">
+                    <a href="#daily-missions" class="px-3 py-2 rounded-xl text-xs font-semibold bg-teal-600 text-white hover:bg-teal-700 transition">
+                        Misi Harian
+                    </a>
+                    <button type="button" id="mobile-menu-btn" aria-label="Menu" class="p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 border border-slate-200 cursor-pointer">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Nav -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 py-3 space-y-1">
+            <a href="#executive-summary" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">1. Executive Summary & Visi Program</a>
+            <a href="#daily-missions" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-teal-700 bg-teal-50">Misi Harian (Senin – Minggu / Hari 1 – 180)</a>
+            <a href="#ebook-outline" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">2. Daftar Isi Struktur E-Book (12 Bab)</a>
+            <a href="#roadmap-24" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">3. Tabel Roadmap Belajar 24 Minggu & KPI</a>
+            <a href="#resource-toolkit" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">4. Resource Toolkit ($0 Cost)</a>
+            <a href="#troubleshooting" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">5. Protokol Mitigasi Motivasi & Plateau</a>
+            <a href="#tracker" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">6. Lembar Monitoring & Self-Assessment</a>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="relative overflow-hidden bg-slate-900 text-white pt-12 pb-16 sm:pt-16 sm:pb-20">
+        <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(#2dd4bf 1px, transparent 1px); background-size: 24px 24px;"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-500/15 border border-teal-400/30 text-teal-300 text-xs font-semibold tracking-wide uppercase mb-6">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                    Accelerated Language Acquisition Blueprint
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-5">
+                    Mastering English: <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-300 to-emerald-300">Panduan Strategis 180 Hari</span>
+                </h1>
+                <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8">
+                    Sistem akselerasi mandiri berbasis neurosains kognitif untuk membawa pembelajar dewasa sibuk dari level dasar <strong class="text-white">(A1/A2)</strong> menuju kefasihan fungsional <strong class="text-white">(B2)</strong> hanya dalam <strong class="text-teal-300">60 menit per hari</strong>—tanpa biaya kursus mahal dan dirancang khusus menembus <em>Month-3 Learning Plateau</em>.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="#daily-missions" class="px-5 py-3 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-sm transition shadow-lg shadow-teal-500/20 flex items-center gap-2">
+                        <i data-lucide="target" class="w-4 h-4"></i> Mulai Misi Harian (Senin–Minggu)
+                    </a>
+                    <a href="#roadmap-24" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 font-semibold text-sm transition flex items-center gap-2">
+                        <i data-lucide="calendar" class="w-4 h-4"></i> Roadmap 24 Minggu
+                    </a>
+                    <a href="#ebook-outline" class="px-5 py-3 rounded-xl bg-slate-800/70 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold text-sm transition flex items-center gap-2">
+                        <i data-lucide="book-open" class="w-4 h-4"></i> 12 Bab E-Book
+                    </a>
+                </div>
+            </div>
+
+            <!-- Key Architectural Pillars Strip -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12 pt-8 border-t border-slate-800">
+                <div class="bg-slate-800/60 backdrop-blur rounded-2xl p-4 border border-slate-700/60">
+                    <div class="text-xs font-semibold text-teal-400 uppercase tracking-wider mb-1">Komitmen Waktu</div>
+                    <div class="text-xl sm:text-2xl font-bold text-white">60 Menit / Hari</div>
+                    <div class="text-xs text-slate-400 mt-1">Micro-blocks berbasis Habit Stacking</div>
+                </div>
+                <div class="bg-slate-800/60 backdrop-blur rounded-2xl p-4 border border-slate-700/60">
+                    <div class="text-xs font-semibold text-amber-400 uppercase tracking-wider mb-1">Target Transformasi</div>
+                    <div class="text-xl sm:text-2xl font-bold text-white">A1/A2 → B2 CEFR</div>
+                    <div class="text-xs text-slate-400 mt-1">3.500+ Active Word Families</div>
+                </div>
+                <div class="bg-slate-800/60 backdrop-blur rounded-2xl p-4 border border-slate-700/60">
+                    <div class="text-xs font-semibold text-sky-400 uppercase tracking-wider mb-1">Investasi Biaya</div>
+                    <div class="text-xl sm:text-2xl font-bold text-white">Rp 0 ($0 Free Tier)</div>
+                    <div class="text-xs text-slate-400 mt-1">100% Kurasi Digital Gratis</div>
+                </div>
+                <div class="bg-slate-800/60 backdrop-blur rounded-2xl p-4 border border-slate-700/60">
+                    <div class="text-xs font-semibold text-rose-400 uppercase tracking-wider mb-1">Fokus Utama</div>
+                    <div class="text-xl sm:text-2xl font-bold text-white">Output & Fluency</div>
+                    <div class="text-xs text-slate-400 mt-1">Solusi minim partner bicara</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+        <!-- ========================================================= -->
+        <!-- SECTION 1: EXECUTIVE SUMMARY & VISI PROGRAM               -->
+        <!-- ========================================================= -->
+        <section id="executive-summary" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-teal-700 bg-teal-50 px-3 py-1 rounded-full border border-teal-200">Bagian 01</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">Executive Summary & Visi Program</h2>
+                    <p class="text-slate-600 mt-1 max-w-2xl">Arsitektur kognitif yang dirancang khusus untuk mengatasi keterbatasan waktu orang dewasa, kebosanan hafalan grammar, dan stagnasi di bulan ke-3.</p>
+                </div>
+            </div>
+
+            <!-- Vision & Cognitive Framework Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                    <div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-4">
+                        <i data-lucide="layers" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">1. Habit Stacking (Jangkar Kebiasaan)</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Pembelajar dewasa gagal bukan karena kurang motivasi, melainkan karena <em>decision fatigue</em>. Setiap sesi belajar ditempelkan pada rutinitas yang sudah otomatis (misal: setelah menyeduh kopi pagi, saat komuter, sebelum tidur) menggunakan formula: <strong>"Setelah [Kebiasaan Lama], saya akan melakukan [Micro-Drill 15 Menit]."</strong>
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                    <div class="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center mb-4">
+                        <i data-lucide="brain" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">2. Spaced Repetition (SRS) Kontekstual</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Melawan <em>Ebbinghaus Forgetting Curve</em> dengan mengulang kosakata dan frasa fungsional (<em>lexical chunks</em>) tepat sebelum otak melupakannya (Hari ke-1, 3, 7, 21, 60). Bukan menghafal kata terisolasi, melainkan menghafal <strong>kalimat utuh siap pakai</strong>.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                    <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center mb-4">
+                        <i data-lucide="mic" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">3. Active Recall & Solo-Output Engine</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Mengatasi masalah "tidak ada teman bicara" melalui 4 teknik output mandiri: <strong>Shadowing</strong> (meniru intonasi native), <strong>Feynman Voice Notes</strong> (menjelaskan topik 2 menit), <strong>AI Voice Roleplay</strong>, dan <strong>Delayed Self-Correction</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The 60-Minute Daily Blueprint & 3-Phase Progression Mapping -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Daily 60-Min Routine -->
+                <div class="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-6 sm:p-7 shadow-md flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider text-teal-400">Daily Protocol</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-800 text-xs font-semibold text-slate-300">Total: 60 Menit</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Formula Harian "15 - 20 - 15 - 10"</h3>
+                        <p class="text-xs text-slate-400 mb-5">Dapat dijalankan sekaligus 1 jam atau dipecah menjadi 4 blok mikro sepanjang hari.</p>
+
+                        <div class="space-y-3.5">
+                            <div class="p-3.5 rounded-xl bg-slate-800/80 border border-slate-700/70">
+                                <div class="flex justify-between items-center text-sm font-bold text-teal-300">
+                                    <span>Blok 1: Pagi (Kopi / Sarapan)</span>
+                                    <span>15 Menit</span>
+                                </div>
+                                <p class="text-xs text-slate-300 mt-1"><strong>SRS & Chunk Acquisition:</strong> Review kartu Anki + tambah 10-15 frasa kontekstual baru beserta audio.</p>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-slate-800/80 border border-slate-700/70">
+                                <div class="flex justify-between items-center text-sm font-bold text-sky-300">
+                                    <span>Blok 2: Siang / Komuter</span>
+                                    <span>20 Menit</span>
+                                </div>
+                                <p class="text-xs text-slate-300 mt-1"><strong>Comprehensible Input & Shadowing:</strong> Menyimak podcast/video terkurasi sambil menirukan pelafalan (10m dengar, 10m shadowing).</p>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-slate-800/80 border border-slate-700/70">
+                                <div class="flex justify-between items-center text-sm font-bold text-amber-300">
+                                    <span>Blok 3: Sore / Pulang Kerja</span>
+                                    <span>15 Menit</span>
+                                </div>
+                                <p class="text-xs text-slate-300 mt-1"><strong>Forced Speaking Output:</strong> Rekam monolog 3 menit, roleplay dengan AI Voice, atau narasi aktivitas sekitar.</p>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-slate-800/80 border border-slate-700/70">
+                                <div class="flex justify-between items-center text-sm font-bold text-rose-300">
+                                    <span>Blok 4: Malam (Sebelum Tidur)</span>
+                                    <span>10 Menit</span>
+                                </div>
+                                <p class="text-xs text-slate-300 mt-1"><strong>Active Recall & Micro-Journaling:</strong> Tulis 5 kalimat refleksi hari ini tanpa kamus untuk konsolidasi memori saat tidur.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3-Phase Progression Mapping -->
+                <div class="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Progression Mapping Logic</span>
+                    <h3 class="text-xl font-bold text-slate-900 mt-1 mb-5">Arsitektur 3 Fase Transformasi (180 Hari)</h3>
+
+                    <div class="space-y-4">
+                        <!-- Phase 1 -->
+                        <div class="p-4 rounded-xl bg-emerald-50/70 border border-emerald-200">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-800 bg-emerald-200/70 px-2.5 py-0.5 rounded-md">Fase 1 • Bulan 1–2 (Minggu 1–8)</span>
+                                <span class="text-xs font-semibold text-emerald-700">Target: A1/A2 → A2+ Solid</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">Fondasi Neuro-Linguistik & Otomatisasi Survival</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                                Membangun kebiasaan harian tanpa friksi, menguasai 1.200 kata frekuensi tertinggi, pola kalimat inti (Present, Past, Future fungsional), dan melatih otot artikulasi mulut melalui <em>phonetic shadowing</em>. Beban kognitif dijaga rendah agar dopamin keberhasilan terbentuk.
+                            </p>
+                        </div>
+
+                        <!-- Phase 2 -->
+                        <div class="p-4 rounded-xl bg-amber-50/70 border border-amber-200">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-amber-800 bg-amber-200/70 px-2.5 py-0.5 rounded-md">Fase 2 • Bulan 3–4 (Minggu 9–16)</span>
+                                <span class="text-xs font-semibold text-amber-700">Target: A2+ → B1+ (Plateau Breaker)</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">Ekspansi, Imersi & Menembus "Month-3 Plateau"</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                                Transisi dari materi pembelajar ke konten autentik berkecepatan normal. Menguasai <em>discourse markers</em> (kata penghubung opini), bercerita secara runtut, dan memaksa otak berpikir dalam bahasa Inggris tanpa menerjemahkan kata per kata.
+                            </p>
+                        </div>
+
+                        <!-- Phase 3 -->
+                        <div class="p-4 rounded-xl bg-indigo-50/70 border border-indigo-200">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-800 bg-indigo-200/70 px-2.5 py-0.5 rounded-md">Fase 3 • Bulan 5–6 (Minggu 17–24)</span>
+                                <span class="text-xs font-semibold text-indigo-700">Target: B1+ → B2 Fungsional</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base">Fluency, Nuansa & Aplikasi Profesional</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                                Komunikasi spontan dalam konteks kerja, negosiasi, presentasi ide kompleks, dan diskusi abstrak. Menguasai idiom profesional, struktur kondisional, serta simulasi wawancara/rapat penuh tanpa skrip.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SECTION: MISI HARIAN SENIN – MINGGU (HARI 1 – 180)        -->
+        <!-- ========================================================= -->
+        <section id="daily-missions" class="scroll-mt-24">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-md overflow-hidden">
+                <!-- Top Mission Header -->
+                <div class="bg-gradient-to-r from-slate-900 via-slate-850 to-teal-950 text-white p-6 sm:p-8">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                        <div>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/20 border border-teal-400/30 text-teal-300 text-xs font-bold uppercase tracking-wider mb-3">
+                                <i data-lucide="zap" class="w-3.5 h-3.5"></i> Daily Execution Engine
+                            </div>
+                            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Misi Harian Senin – Minggu (180 Hari)</h2>
+                            <p class="text-sm text-slate-300 mt-1 max-w-2xl">
+                                Eksekusi terstruktur dari Senin hingga Minggu: setiap hari memiliki target mikro 60 menit, tantangan bicara mandiri, dan prompt siap salin untuk AI Tutor.
+                            </p>
+                        </div>
+
+                        <!-- Gamified Progress Badges -->
+                        <div class="grid grid-cols-3 gap-3 sm:gap-4 shrink-0">
+                            <div class="bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-3.5 text-center">
+                                <span class="text-[11px] text-teal-300 font-semibold uppercase block">Misi Selesai</span>
+                                <span id="mission-completed-count" class="text-xl sm:text-2xl font-extrabold text-white mt-0.5 block">0 / 180</span>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-3.5 text-center">
+                                <span class="text-[11px] text-amber-300 font-semibold uppercase block">Mastery XP</span>
+                                <span id="mission-xp-count" class="text-xl sm:text-2xl font-extrabold text-white mt-0.5 block">0 XP</span>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-3.5 text-center">
+                                <span class="text-[11px] text-sky-300 font-semibold uppercase block">Komitmen</span>
+                                <span class="text-xl sm:text-2xl font-extrabold text-white mt-0.5 block">60m/Hari</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day Selector & Controls -->
+                    <div class="mt-6 pt-6 border-t border-white/10 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 no-print">
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="selectMissionDay(selectedMissionDay - 1)" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 transition cursor-pointer" title="Hari Sebelumnya">
+                                <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                            </button>
+                            <div class="flex items-center gap-2 bg-slate-950/60 border border-white/15 rounded-xl px-3 py-1.5">
+                                <label for="mission-day-select" class="text-xs text-slate-400 font-medium">Pilih Hari:</label>
+                                <select id="mission-day-select" onchange="selectMissionDay(parseInt(this.value, 10))" class="bg-transparent text-white font-bold text-sm focus:outline-none cursor-pointer">
+                                    <!-- Populated dynamically 1..180 -->
+                                </select>
+                            </div>
+                            <button type="button" onclick="selectMissionDay(selectedMissionDay + 1)" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 transition cursor-pointer" title="Hari Berikutnya">
+                                <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button type="button" onclick="jumpToTodayWeekday()" class="px-3.5 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-400/30 text-xs font-semibold transition flex items-center gap-1.5 cursor-pointer">
+                                <i data-lucide="calendar-check" class="w-3.5 h-3.5"></i> Hari Ini (<span id="today-weekday-label">Senin</span>)
+                            </button>
+                            <button type="button" onclick="jumpToActiveTrackerDay()" class="px-3.5 py-2 rounded-xl bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-400/30 text-xs font-semibold transition flex items-center gap-1.5 cursor-pointer">
+                                <i data-lucide="compass" class="w-3.5 h-3.5"></i> Hari Aktif Tracker
+                            </button>
+                            <button type="button" onclick="toggleMissionMap()" id="toggle-map-btn" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 text-xs font-semibold transition flex items-center gap-1.5 cursor-pointer">
+                                <i data-lucide="grid" class="w-3.5 h-3.5"></i> Peta 180 Hari
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Collapsible 180-Day Visual Matrix -->
+                    <div id="mission-180-map" class="hidden mt-5 p-4 rounded-2xl bg-slate-950/70 border border-white/10">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3 text-xs">
+                            <span class="font-bold text-slate-200">Peta Perjalanan 180 Hari (Klik angka untuk membuka misi hari tersebut):</span>
+                            <div class="flex items-center gap-3 text-[11px] text-slate-300">
+                                <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-emerald-500 inline-block"></span> Selesai</span>
+                                <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-teal-400 ring-2 ring-white inline-block"></span> Sedang Dibuka</span>
+                                <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-slate-800 border border-slate-600 inline-block"></span> Belum</span>
+                            </div>
+                        </div>
+                        <div id="mission-map-grid" class="grid grid-cols-10 sm:grid-cols-15 md:grid-cols-20 gap-1.5 max-h-52 overflow-y-auto pr-1">
+                            <!-- Populated dynamically 1..180 -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weekly Monday-to-Sunday Overview & Sprint Selector -->
+                <div class="bg-slate-50 border-b border-slate-200 p-5 sm:p-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-teal-700 block">Ritme Eksekusi Mingguan</span>
+                            <h3 class="text-base sm:text-lg font-extrabold text-slate-900" id="mon-sun-heading">Jadwal Misi Harian: Senin – Minggu (Minggu ke-1)</h3>
+                        </div>
+                        <span class="text-xs text-slate-500">Klik hari (Senin–Minggu) untuk membuka panduan 60 menit & AI Prompt</span>
+                    </div>
+
+                    <!-- 7-Day Monday to Sunday Interactive Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-2.5" id="weekly-mon-sun-grid">
+                        <!-- Populated dynamically for Senin..Minggu -->
+                    </div>
+                </div>
+
+                <!-- Active Mission Briefing Content -->
+                <div class="p-6 sm:p-8" id="mission-briefing-container">
+                    <!-- Populated dynamically by renderMissionBriefing() -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SECTION 2: DAFTAR ISI STRUKTUR E-BOOK (12 BAB UTAMA)      -->
+        <!-- ========================================================= -->
+        <section id="ebook-outline" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-indigo-700 bg-indigo-50 px-3 py-1 rounded-full border border-indigo-200">Bagian 02</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">Daftar Isi Struktur E-Book (12 Bab Utama)</h2>
+                    <p class="text-slate-600 mt-1 max-w-2xl">Blueprint naskah lengkap yang memadukan teori psikologi kognitif, teknik akuisisi bahasa praktis, dan lembar kerja aplikatif.</p>
+                </div>
+                <div class="flex flex-wrap gap-2 no-print">
+                    <button type="button" onclick="filterChapters('all')" class="chap-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-slate-900 text-white transition cursor-pointer" data-part="all">Semua (12 Bab)</button>
+                    <button type="button" onclick="filterChapters('1')" class="chap-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-part="1">Bagian I: Mindset & Sistem</button>
+                    <button type="button" onclick="filterChapters('2')" class="chap-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-part="2">Bagian II: Mesin Input</button>
+                    <button type="button" onclick="filterChapters('3')" class="chap-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-part="3">Bagian III: Mesin Output</button>
+                    <button type="button" onclick="filterChapters('4')" class="chap-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-part="4">Bagian IV: B2 Mastery</button>
+                </div>
+            </div>
+
+            <div id="chapters-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Populated dynamically by JS -->
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SECTION 3: TABEL ROADMAP BELAJAR 24 MINGGU & KPI BULANAN  -->
+        <!-- ========================================================= -->
+        <section id="roadmap-24" class="scroll-mt-24">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-6 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">Bagian 03</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">Roadmap Belajar 24 Minggu & Metrik KPI Bulanan</h2>
+                    <p class="text-slate-600 mt-1 max-w-2xl">Peta jalan operasional minggu demi minggu dengan target output terukur untuk memastikan progres konsisten menuju B2.</p>
+                </div>
+
+                <!-- Phase Tabs & Search -->
+                <div class="flex flex-col sm:flex-row gap-3 no-print">
+                    <div class="relative">
+                        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                        <input type="text" id="roadmap-search" placeholder="Cari topik / minggu..." class="pl-9 pr-4 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 w-full sm:w-56">
+                    </div>
+                    <div class="inline-flex rounded-xl bg-slate-200/70 p-1 overflow-x-auto">
+                        <button type="button" onclick="filterRoadmap('all')" class="phase-btn px-3 py-1.5 rounded-lg text-xs font-bold tab-active transition whitespace-nowrap cursor-pointer" data-phase="all">24 Minggu</button>
+                        <button type="button" onclick="filterRoadmap('1')" class="phase-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 hover:text-slate-900 transition whitespace-nowrap cursor-pointer" data-phase="1">Fase 1 (W1-8)</button>
+                        <button type="button" onclick="filterRoadmap('2')" class="phase-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 hover:text-slate-900 transition whitespace-nowrap cursor-pointer" data-phase="2">Fase 2 (W9-16)</button>
+                        <button type="button" onclick="filterRoadmap('3')" class="phase-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 hover:text-slate-900 transition whitespace-nowrap cursor-pointer" data-phase="3">Fase 3 (W17-24)</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 24-Week Table Container -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden mb-10">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-900 text-white text-xs uppercase tracking-wider">
+                                <th class="py-3.5 px-4 font-semibold w-28">Minggu / Fase</th>
+                                <th class="py-3.5 px-4 font-semibold min-w-[200px]">Tema & Fokus Kognitif</th>
+                                <th class="py-3.5 px-4 font-semibold min-w-[260px]">Rutinitas Input & Immersion (35m)</th>
+                                <th class="py-3.5 px-4 font-semibold min-w-[260px]">Drill Output & Active Recall (25m)</th>
+                                <th class="py-3.5 px-4 font-semibold min-w-[180px]">Milestone Mingguan</th>
+                            </tr>
+                        </thead>
+                        <tbody id="roadmap-tbody" class="divide-y divide-slate-200 text-sm">
+                            <!-- Populated dynamically by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Monthly KPI Evaluation Matrix -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Quality Assurance & Benchmarking</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-0.5">Matriks Evaluasi Kemajuan (KPI) Bulanan (Bulan 1 – 6)</h3>
+                    </div>
+                    <span class="text-xs font-medium text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg">Audit setiap akhir Minggu ke-4, 8, 12, 16, 20, 24</span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="kpi-cards-grid">
+                    <!-- Populated dynamically by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SECTION 4: RESOURCE TOOLKIT (DAFTAR ALAT GRATIS)          -->
+        <!-- ========================================================= -->
+        <section id="resource-toolkit" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-sky-700 bg-sky-50 px-3 py-1 rounded-full border border-sky-200">Bagian 04</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">Resource Toolkit (Ekosistem Belajar $0)</h2>
+                    <p class="text-slate-600 mt-1 max-w-2xl">Kurasi alat digital gratis dengan strategi pemanfaatan taktis untuk menyamai kualitas kursus privat profesional.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-2 no-print">
+                    <button type="button" onclick="filterTools('all')" class="tool-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-slate-900 text-white transition cursor-pointer" data-cat="all">Semua Alat</button>
+                    <button type="button" onclick="filterTools('srs')" class="tool-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-cat="srs">SRS & Kosakata</button>
+                    <button type="button" onclick="filterTools('listening')" class="tool-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-cat="listening">Podcast & Audio</button>
+                    <button type="button" onclick="filterTools('speaking')" class="tool-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-cat="speaking">Speaking & AI Partner</button>
+                    <button type="button" onclick="filterTools('reading')" class="tool-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer" data-cat="reading">Reading & Grammar</button>
+                </div>
+            </div>
+
+            <div id="tools-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Populated dynamically by JS -->
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SECTION 5: PROTOKOL MITIGASI GANGGUAN MOTIVASI            -->
+        <!-- ========================================================= -->
+        <section id="troubleshooting" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-700 bg-amber-50 px-3 py-1 rounded-full border border-amber-200">Bagian 05</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">Protokol Mitigasi Gangguan Motivasi (Psychological Troubleshooting)</h2>
+                <p class="text-slate-600 mt-1 max-w-3xl">Sistem pertahanan psikologis berbasis sains perilaku untuk mencegah <em>dropout</em>, mengatasi <em>Month-3 Plateau</em>, dan menurunkan <em>Affective Filter</em> saat berbicara.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6" id="troubleshooting-grid">
+                <!-- Populated dynamically by JS -->
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SECTION 6: LEMBAR MONITORING & PROGRESS TRACKER           -->
+        <!-- ========================================================= -->
+        <section id="tracker" class="scroll-mt-24">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-md p-6 sm:p-8">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-200">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="text-xs font-bold uppercase tracking-widest text-teal-700 bg-teal-50 px-3 py-1 rounded-full border border-teal-200">Bagian 06 • Interaktif</span>
+                            <span id="tracker-autosave-pill" class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                <span id="tracker-autosave-dot" class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                                <span id="tracker-autosave-text">Tersimpan Otomatis</span>
+                            </span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Lembar Monitoring & Self-Assessment Sheet</h2>
+                        <p class="text-sm text-slate-600 mt-1">Setiap centang, misi selesai, dan catatan refleksi langsung tersimpan otomatis secara real-time di browser maupun cloud Anda.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 no-print">
+                        <button type="button" onclick="copyProgressReport()" class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition flex items-center gap-2 cursor-pointer">
+                            <i data-lucide="copy" class="w-4 h-4"></i> Salin Laporan Progres
+                        </button>
+                        <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 text-xs font-semibold transition flex items-center gap-2 cursor-pointer">
+                            <i data-lucide="printer" class="w-4 h-4"></i> Cetak / PDF
+                        </button>
+                        <button type="button" id="reset-tracker-btn" onclick="handleResetClick()" class="px-3 py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-semibold transition flex items-center gap-1.5 cursor-pointer">
+                            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> <span id="reset-btn-label">Reset</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Overall Readiness Dashboard -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mt-8">
+                    <!-- Left: Daily 60-Min Habit Stack Checklist & Streak -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
+                                    <i data-lucide="flame" class="w-5 h-5 text-amber-500"></i>
+                                    Daily 60-Min Habit Checklist
+                                </h3>
+                                <span id="daily-score-badge" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-teal-100 text-teal-800">0 / 60 Menit</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mb-4">Centang blok yang telah diselesaikan hari ini untuk mengunci konsistensi harian:</p>
+
+                            <div class="space-y-2.5" id="daily-checklist">
+                                <label class="flex items-start gap-3 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-teal-400 transition">
+                                    <input type="checkbox" class="daily-task mt-1 w-4 h-4 accent-teal-600 rounded" data-mins="15" id="task-1">
+                                    <div class="text-xs">
+                                        <span class="font-bold text-slate-900 block">Blok 1: SRS & 12 Lexical Chunks (15 Menit)</span>
+                                        <span class="text-slate-500">Review Anki + tambahkan frasa baru dengan audio.</span>
+                                    </div>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-teal-400 transition">
+                                    <input type="checkbox" class="daily-task mt-1 w-4 h-4 accent-teal-600 rounded" data-mins="20" id="task-2">
+                                    <div class="text-xs">
+                                        <span class="font-bold text-slate-900 block">Blok 2: Active Listening & Shadowing (20 Menit)</span>
+                                        <span class="text-slate-500">10m menyimak tanpa teks + 10m meniru intonasi speaker.</span>
+                                    </div>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-teal-400 transition">
+                                    <input type="checkbox" class="daily-task mt-1 w-4 h-4 accent-teal-600 rounded" data-mins="15" id="task-3">
+                                    <div class="text-xs">
+                                        <span class="font-bold text-slate-900 block">Blok 3: Forced Speaking Output (15 Menit)</span>
+                                        <span class="text-slate-500">Rekam monolog 3 menit / diskusi voice AI tanpa skrip.</span>
+                                    </div>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-teal-400 transition">
+                                    <input type="checkbox" class="daily-task mt-1 w-4 h-4 accent-teal-600 rounded" data-mins="10" id="task-4">
+                                    <div class="text-xs">
+                                        <span class="font-bold text-slate-900 block">Blok 4: Active Recall Micro-Journal (10 Menit)</span>
+                                        <span class="text-slate-500">Tulis 5 kalimat rangkuman hari ini dari memori.</span>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <!-- Day Counter Control -->
+                            <div class="mt-5 pt-4 border-t border-slate-200 flex items-center justify-between">
+                                <div>
+                                    <span class="text-xs font-semibold text-slate-500 block">Hari Berjalan (1–180) • <span id="tracker-missions-summary" class="text-teal-700 font-bold">0 Misi Tuntas</span></span>
+                                    <span class="text-lg font-extrabold text-slate-900">Hari ke-<span id="current-day-display">1</span> <span class="text-xs font-normal text-slate-500">/ 180</span></span>
+                                </div>
+                                <div class="flex items-center gap-2 no-print">
+                                    <button type="button" onclick="changeDay(-1)" class="w-9 h-9 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 font-bold text-slate-700 cursor-pointer">-</button>
+                                    <button type="button" onclick="changeDay(1)" class="px-3.5 h-9 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold cursor-pointer">+1 Hari Selesai</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Reflection Note Box -->
+                        <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200">
+                            <label for="reflection-notes" class="font-bold text-slate-900 text-sm block mb-2">Catatan Evaluasi Diri & Hambatan Minggu Ini</label>
+                            <textarea id="reflection-notes" rows="3" placeholder="Contoh: Minggu ke-10 mulai merasa bosan dengan podcast berita, ganti ke topik teknologi & bisnis..." class="w-full rounded-xl border border-slate-300 p-3 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500 bg-white"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Right: CEFR B2 Competency Self-Assessment Checkpoints -->
+                    <div class="lg:col-span-7 bg-slate-50 rounded-2xl p-5 sm:p-6 border border-slate-200">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-base">Audit Kompetensi Fungsional (A1/A2 → B2)</h3>
+                                <p class="text-xs text-slate-500">Centang indikator kemampuan nyata yang sudah berhasil Anda demonstrasikan:</p>
+                            </div>
+                            <div class="text-right">
+                                <span id="cefr-level-badge" class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-slate-900 text-teal-300">Level: A1/A2 Foundation</span>
+                            </div>
+                        </div>
+
+                        <!-- Progress Bar -->
+                        <div class="w-full bg-slate-200 rounded-full h-3 mb-5 overflow-hidden">
+                            <div id="cefr-progress-bar" class="bg-gradient-to-r from-teal-500 to-emerald-500 h-3 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+
+                        <div class="space-y-3 max-h-[430px] overflow-y-auto pr-1" id="self-assessment-list">
+                            <!-- Populated dynamically by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-10 mt-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div>
+                <span class="font-bold text-white">Mastering English: Panduan Strategis 180 Hari</span> — Master Plan & E-Book Blueprint (A1/A2 → B2).
+            </div>
+            <div>
+                Dirancang dengan prinsip <em>Habit Stacking</em>, <em>Spaced Repetition</em>, dan <em>Active Recall</em>.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Complete Application Logic & Pedagogical Datasets -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // ==========================================
+        // 0. DUAL AUTO-SAVE (LOCALSTORAGE + FIRESTORE)
+        // ==========================================
+        const LOCAL_STORAGE_KEY = 'mastering_english_180_progress_v1';
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        let firebaseConfig = null;
+        try {
+            if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+                firebaseConfig = JSON.parse(__firebase_config);
+            }
+        } catch (e) {
+            console.warn('Konfigurasi cloud tidak tersedia:', e);
+        }
+
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let unsubscribeSnapshot = null;
+        let saveDebounceTimer = null;
+
+        if (firebaseConfig) {
+            try {
+                const app = initializeApp(firebaseConfig);
+                db = getFirestore(app);
+                auth = getAuth(app);
+            } catch (e) {
+                console.warn('Inisialisasi cloud gagal:', e);
+            }
+        }
+
+        function setAutoSaveStatus(state, text) {
+            const navText = document.getElementById('nav-autosave-text');
+            const navDot = document.getElementById('nav-autosave-dot');
+            const trackerText = document.getElementById('tracker-autosave-text');
+            const trackerDot = document.getElementById('tracker-autosave-dot');
+            const missionNoteBadge = document.getElementById('mission-note-autosave');
+
+            if (navText) navText.textContent = text;
+            if (trackerText) trackerText.textContent = text;
+            if (missionNoteBadge) missionNoteBadge.textContent = text;
+
+            const dotColor = state === 'saving'
+                ? 'bg-amber-400 animate-pulse'
+                : state === 'error'
+                    ? 'bg-rose-500'
+                    : 'bg-emerald-500';
+
+            if (navDot) navDot.className = `w-2 h-2 rounded-full ${dotColor}`;
+            if (trackerDot) trackerDot.className = `w-2 h-2 rounded-full ${dotColor}`;
+        }
+
+        // ==========================================
+        // 1. E-BOOK OUTLINE DATA (12 BAB UTAMA)
+        // ==========================================
+        const ebookChapters = [
+            {
+                num: "Bab 01",
+                part: "1",
+                partLabel: "Bagian I: Mindset & Sistem",
+                title: "Dekonstruksi Mitos Belajar Bahasa pada Orang Dewasa",
+                summary: "Mengapa otak dewasa justru lebih unggul dibanding anak-anak dalam pengenalan pola (pattern recognition), dan bagaimana menghentikan trauma hafalan tenses tradisional.",
+                keyTakeaway: "Audit diagnostik level awal (A1/A2) & penetapan tujuan fungsional 180 hari."
+            },
+            {
+                num: "Bab 02",
+                part: "1",
+                partLabel: "Bagian I: Mindset & Sistem",
+                title: "Arsitektur Habit Stacking: Mengunci 60 Menit Tanpa Willpower",
+                summary: "Cara memecah 1 jam menjadi 4 blok mikro (15-20-15-10 menit) yang menempel pada rutinitas kopi pagi, komuter, istirahat siang, dan persiapan tidur.",
+                keyTakeaway: "Peta Jangkar Kebiasaan Pribadi & desain lingkungan belajar bebas friksi."
+            },
+            {
+                num: "Bab 03",
+                part: "1",
+                partLabel: "Bagian I: Mindset & Sistem",
+                title: "Hukum Pareto 80/20 & Lexical Chunks Strategy",
+                summary: "Menguasai 1.500–3.500 keluarga kata berfrekuensi tertinggi dalam bentuk frasa utuh (collocations) daripada daftar kosakata terisolasi yang mudah lupa.",
+                keyTakeaway: "Template dek Anki SRS kontekstual dengan audio native & gambar."
+            },
+            {
+                num: "Bab 04",
+                part: "2",
+                partLabel: "Bagian II: Mesin Input",
+                title: "Comprehensible Input (i+1) & Teknik Narrow Listening",
+                summary: "Memilih materi audio yang 80% sudah dipahami agar otak menyerap struktur tata bahasa secara bawah sadar tanpa kelelahan kognitif.",
+                keyTakeaway: "Kurasi 30 hari pertama podcast bertingkat & teknik transkrip bertahap."
+            },
+            {
+                num: "Bab 05",
+                part: "2",
+                partLabel: "Bagian II: Mesin Input",
+                title: "Sentence Mining: Mengubah Konten Favorit Menjadi Kurikulum Pribadi",
+                summary: "Teknik mengekstrak kalimat emas dari YouTube, artikel berita, dan film menggunakan alat gratis untuk dimasukkan ke dalam siklus Spaced Repetition.",
+                keyTakeaway: "Alur kerja 10 menit/hari 'Watch → Mine → Review → Activate'."
+            },
+            {
+                num: "Bab 06",
+                part: "2",
+                partLabel: "Bagian II: Mesin Input",
+                title: "Grammar fungsional: Pola Inti Komunikasi Tanpa Menghafal Rumus",
+                summary: "Memahami logika waktu (Timeframes), modal verbs untuk kesopanan profesional, dan konektor logika melalui contoh nyata.",
+                keyTakeaway: "Lembar contekan 25 Pola Kalimat Penggerak Percakapan Sehari-hari."
+            },
+            {
+                num: "Bab 07",
+                part: "3",
+                partLabel: "Bagian III: Mesin Output",
+                title: "Phonetic Shadowing: Kalibrasi Otot Artikulasi & Connected Speech",
+                summary: "Mengapa pembelajar sering tidak mengerti ucapan native yang cepat—membedah linking sounds, reductions (gonna, wanna), dan intonasi.",
+                keyTakeaway: "Protokol latihan Shadowing 10 menit harian untuk kejelasan pelafalan."
+            },
+            {
+                num: "Bab 08",
+                part: "3",
+                partLabel: "Bagian III: Mesin Output",
+                title: "Solo Speaking Engine: Fasih Berbicara Tanpa Partner Manusia",
+                summary: "Mengatasi kendala minimnya lawan bicara lewat teknik 4-3-2 Fluency Drill, Feynman Voice Notes, dan narasi aktivitas harian.",
+                keyTakeaway: "Bank 60 topik monolog terstruktur & teknik rekaman evaluasi diri."
+            },
+            {
+                num: "Bab 09",
+                part: "3",
+                partLabel: "Bagian III: Mesin Output",
+                title: "AI Voice Roleplay: Simulasi Tutor Privat 24/7 Gratis",
+                summary: "Rekayasa prompt (Prompt Engineering) untuk mengubah AI gratis menjadi partner diskusi sabar yang memberi koreksi tata bahasa secara real-time.",
+                keyTakeaway: "15 skrip prompt AI untuk simulasi rapat, wawancara, dan debat ringan."
+            },
+            {
+                num: "Bab 10",
+                part: "4",
+                partLabel: "Bagian IV: B2 Mastery",
+                title: "Menembus 'Month-3 Learning Plateau' (Gurun Menengah)",
+                summary: "Strategi neuroplastisitas saat kemajuan terasa melambat di bulan ke-3: meningkatkan kompleksitas input dan menghilangkan fossilized errors.",
+                keyTakeaway: "Protokol Reset 14 Hari & peralihan ke konten autentik berkecepatan normal."
+            },
+            {
+                num: "Bab 11",
+                part: "4",
+                partLabel: "Bagian IV: B2 Mastery",
+                title: "Berpikir dalam Bahasa Inggris & Struktur Argumen PREP",
+                summary: "Menghentikan kebiasaan menerjemahkan di kepala dengan melatih kerangka Point–Reason–Example–Point untuk opini spontan.",
+                keyTakeaway: "Daftar 40 Discourse Markers B2 untuk transisi argumen yang elegan."
+            },
+            {
+                num: "Bab 12",
+                part: "4",
+                partLabel: "Bagian IV: B2 Mastery",
+                title: "Komunikasi Profesional B2 & Ekosistem Bilingual Seumur Hidup",
+                summary: "Aplikasi tingkat lanjut untuk presentasi, negosiasi win-win, korespondensi bisnis, serta menjaga level B2 setelah hari ke-180.",
+                keyTakeaway: "Ujian Capstone Hari ke-180 & Rencana Pemeliharaan Bahasa Jangka Panjang."
+            }
+        ];
+
+        // ==========================================
+        // 2. ROADMAP 24 MINGGU DATA
+        // ==========================================
+        const roadmapWeeks = [
+            // FASE 1: FONDASI (MINGGU 1 - 8)
+            {
+                week: "Minggu 1",
+                phase: "1",
+                phaseName: "Fase 1: Fondasi",
+                theme: "Kalibrasi Sistem, Bunyi Dasar & Identitas Diri",
+                input: "Instal Anki, 15m/hari 500 kata inti + audio; 20m menyimak dialog perkenalan lambat (BBC Learning English).",
+                output: "10m Shadowing bunyi vokal/konsonan sulit; 15m rekam perkenalan diri & rutinitas 90 detik tanpa teks.",
+                milestone: "Habit stack 60m berjalan 6/7 hari; 100 frasa dasar masuk SRS."
+            },
+            {
+                week: "Minggu 2",
+                phase: "1",
+                phaseName: "Fase 1: Fondasi",
+                theme: "Rutinitas Harian & Manajemen Waktu (Present Frame)",
+                input: "15m SRS 100 frasa kerja harian; 20m video keseharian dengan transkrip bahasa Inggris.",
+                output: "15m narasi aktivitas sekitar secara lisan (thinking out loud); 10m jurnal 5 kalimat tentang hari ini.",
+                milestone: "Mampu mendeskripsikan jadwal kerja & kebiasaan harian secara runtut."
+            },
+            {
+                week: "Minggu 3",
+                phase: "1",
+                phaseName: "Fase 1: Fondasi",
+                theme: "Pengalaman & Cerita Masa Lalu (Past Frame)",
+                input: "15m SRS 50 kata kerja tidak beraturan (irregular verbs) dalam konteks kalimat; 20m cerita pendek audio.",
+                output: "15m menceritakan kejadian akhir pekan lalu (3 menit); 10m menulis ringkasan pengalaman masa lalu.",
+                milestone: "Otomatisasi penggunaan pola lampau pada 30 kata kerja paling sering dipakai."
+            },
+            {
+                week: "Minggu 4",
+                phase: "1",
+                phaseName: "Fase 1: Fondasi",
+                theme: "Rencana, Target & Janji Temu (Future Frame)",
+                input: "15m SRS frasa perencanaan & waktu; 20m menyimak percakapan pengaturan jadwal & proyek.",
+                output: "15m AI Voice Roleplay membuat janji & menjelaskan rencana 6 bulan; 10m audit KPI Bulan 1.",
+                milestone: "Lulus Audit Bulan 1: 450+ frasa aktif & mampu bercakap dasar 5 menit."
+            },
+            {
+                week: "Minggu 5",
+                phase: "1",
+                phaseName: "Fase 1: Fondasi",
+                theme: "Interaksi Transaksional, Arah & Solusi Masalah",
+                input: "15m SRS frasa restoran, perjalanan, belanja & komplain sopan; 20m dialog situasi nyata.",
+                output: "15m simulasi pemesanan/komplain layanan bersama AI Tutor; 10m menulis skenario tanya-jawab.",
+                milestone: "Percaya diri menangani 5 skenario perjalanan & layanan publik tanpa panik."
+            },
+            {
+                week: "Minggu 6",
+                phase: "1",
+                phaseName: "Fase 1: Fondasi",
+                theme: "Preferensi, Perbandingan & Alasan Sederhana",
+                input: "15m SRS kata sifat komparatif & penghubung alasan (because, since, although); 20m ulasan produk.",
+                output: "15m membandingkan 2 pilihan (misal: WFH vs WFO) selama 3 menit; 10m jurnal perbandingan.",
+                milestone: "Mampu memberikan alasan logis di balik pilihan pribadi secara spontan."
+            },
+            {
+                week: "Minggu 7",
+                phase: "1",
+                phaseName: "Fase 1: Fondasi",
+                theme: "Connected Speech & Akselerasi Pemahaman Audio",
+                input: "15m SRS reduksi bunyi (gonna, wanna, kind of, sort of); 20m video YouTube kecepatan 0.9x–1.0x.",
+                output: "15m Shadowing klip wawancara native 90 detik; 10m transkripsi mandiri 5 kalimat audio.",
+                milestone: "Pemahaman menyimak meningkat drastis pada percakapan berkecepatan alami."
+            },
+            {
+                week: "Minggu 8",
+                phase: "1",
+                phaseName: "Fase 1: Fondasi",
+                theme: "Konsolidasi Fase 1 & Transisi Menuju B1",
+                input: "15m pembersihan antrean SRS (1.000+ frasa); 20m menyimak podcast diskusi ringan 6 menit.",
+                output: "15m simulasi percakapan umum 10 menit dengan AI; 10m Audit KPI Bulan 2 & tes level tengah.",
+                milestone: "Tembus level A2+ Solid; siap masuk ke fase ekspansi & imersi."
+            },
+
+            // FASE 2: EKSPANSI & IMERSI (MINGGU 9 - 16)
+            {
+                week: "Minggu 9",
+                phase: "2",
+                phaseName: "Fase 2: Ekspansi",
+                theme: "Menyatakan Opini & Struktur Argumen PREP",
+                input: "15m SRS 40 frasa opini (In my view, From my perspective, It seems to me); 20m podcast opini sosial.",
+                output: "15m latihan monolog PREP (Point-Reason-Example-Point) pada 3 topik; 10m rangkuman argumen.",
+                milestone: "Mampu menyampaikan pendapat terstruktur selama 3 menit tanpa terbata."
+            },
+            {
+                week: "Minggu 10",
+                phase: "2",
+                phaseName: "Fase 2: Ekspansi",
+                theme: "Storytelling Runtut & Deskripsi Detail",
+                input: "15m SRS kata keterangan waktu & emosi cerita; 20m menyimak kisah inspiratif / TED-Ed.",
+                output: "15m 4-3-2 Fluency Drill menceritakan titik balik hidup/karier; 10m perbaikan struktur narasi.",
+                milestone: "Kecepatan bicara (WPM) naik 20% dengan alur cerita yang koheren."
+            },
+            {
+                week: "Minggu 11",
+                phase: "2",
+                phaseName: "Fase 2: Ekspansi",
+                theme: "Plateau Breaker: Narrow Immersion Topik Minat",
+                input: "15m Sentence Mining dari konten minat pribadi (bisnis/teknologi/kesehatan); 20m video autentik.",
+                output: "15m Feynman Technique: menjelaskan ulang isi video kepada pemula; 10m catatan kosakata baru.",
+                milestone: "Berhasil menembus kejenuhan Bulan ke-3 lewat topik yang relevan secara personal."
+            },
+            {
+                week: "Minggu 12",
+                phase: "2",
+                phaseName: "Fase 2: Ekspansi",
+                theme: "Saran, Keharusan & Situasi Hipotetis (Modals)",
+                input: "15m SRS nuansa should, must, might, could have; 20m podcast tanya-jawab konsultasi karier.",
+                output: "15m AI Roleplay menjadi mentor yang memberi solusi masalah kerja; 10m Audit KPI Bulan 3.",
+                milestone: "Lulus Audit Bulan 3: 1.800+ frasa aktif & masuk zona B1 Functional."
+            },
+            {
+                week: "Minggu 13",
+                phase: "2",
+                phaseName: "Fase 2: Ekspansi",
+                theme: "Bahasa Tempat Kerja: Rapat & Update Proyek",
+                input: "15m SRS kosakata kolaborasi tim, tenggat waktu & laporan status; 20m simulasi rapat bisnis.",
+                output: "15m menyampaikan laporan progres proyek 4 menit tanpa catatan; 10m menulis email tindak lanjut.",
+                milestone: "Mampu berpartisipasi aktif dalam rapat harian (daily standup) berbahasa Inggris."
+            },
+            {
+                week: "Minggu 14",
+                phase: "2",
+                phaseName: "Fase 2: Ekspansi",
+                theme: "Setuju, Tidak Setuju & Menyela Secara Diplomatis",
+                input: "15m SRS frasa kesopanan profesional (I see your point, however...); 20m diskusi panel.",
+                output: "15m debat ramah 10 menit dengan AI Tutor pada isu tren industri; 10m jurnal refleksi.",
+                milestone: "Mampu menyanggah pendapat lawan bicara tanpa terdengar kasar atau kaku."
+            },
+            {
+                week: "Minggu 15",
+                phase: "2",
+                phaseName: "Fase 2: Ekspansi",
+                theme: "Berita Global, Tren Teknologi & Ringkasan Kritis",
+                input: "15m SRS kosakata berita & ekonomi; 20m membaca & menyimak berita BBC/NPR kecepatan penuh.",
+                output: "15m merangkum 2 berita utama hari ini secara lisan; 10m menulis analisis singkat 6 kalimat.",
+                milestone: "Memahami 80%+ ide pokok berita internasional tanpa kamus."
+            },
+            {
+                week: "Minggu 16",
+                phase: "2",
+                phaseName: "Fase 2: Ekspansi",
+                theme: "Konsolidasi Fase 2 & Eliminasi Translasi Mental",
+                input: "15m review intensif 2.400+ kartu SRS; 20m imersi video tanpa subtitle sama sekali.",
+                output: "15m sesi bicara bebas 12 menit (tanpa persiapan topik); 10m Audit KPI Bulan 4.",
+                milestone: "Tembus level B1+ Solid; berpikir langsung dalam pola bahasa Inggris."
+            },
+
+            // FASE 3: FLUENCY & APLIKASI (MINGGU 17 - 24)
+            {
+                week: "Minggu 17",
+                phase: "3",
+                phaseName: "Fase 3: B2 Fluency",
+                theme: "Struktur Kondisional & Pengambilan Keputusan Kompleks",
+                input: "15m SRS pola If-clauses (tipe 1, 2, 3) dalam konteks analisis risiko; 20m studi kasus bisnis.",
+                output: "15m mengevaluasi skenario 'What if' pada proyek kerja; 10m menulis rekomendasi keputusan.",
+                milestone: "Menggunakan kalimat pengandaian kompleks secara alami saat berdiskusi."
+            },
+            {
+                week: "Minggu 18",
+                phase: "3",
+                phaseName: "Fase 3: B2 Fluency",
+                theme: "Presentasi Ide, Pitching & Persuasi",
+                input: "15m SRS frasa transisi presentasi (Moving on to, To illustrate this); 20m analisis TED Talks.",
+                output: "15m melakukan presentasi pitch 5 menit + menjawab pertanyaan kritis AI; 10m evaluasi rekaman.",
+                milestone: "Mampu membawakan presentasi terstruktur dengan intonasi persuasif."
+            },
+            {
+                week: "Minggu 19",
+                phase: "3",
+                phaseName: "Fase 3: B2 Fluency",
+                theme: "Wawancara Kerja & Storytelling Pencapaian (STAR)",
+                input: "15m SRS kosakata kepemimpinan & dampak terukur; 20m simulasi wawancara profesional.",
+                output: "15m menjawab 5 pertanyaan behavioral menggunakan metode STAR; 10m memoles jawaban terkuat.",
+                milestone: "Siap menghadapi wawancara kerja internasional dengan percaya diri tinggi."
+            },
+            {
+                week: "Minggu 20",
+                phase: "3",
+                phaseName: "Fase 3: B2 Fluency",
+                theme: "Negosiasi Win-Win & Penanganan Keberatan",
+                input: "15m SRS frasa tawar-menawar & kompromi (Would you be open to...); 20m dialog negosiasi.",
+                output: "15m AI Roleplay negosiasi kontrak/gaji/tenggat waktu; 10m Audit KPI Bulan 5.",
+                milestone: "Lulus Audit Bulan 5: 3.000+ frasa aktif & masuk gerbang B2 Upper-Intermediate."
+            },
+            {
+                week: "Minggu 21",
+                phase: "3",
+                phaseName: "Fase 3: B2 Fluency",
+                theme: "Diskusi Abstrak, Budaya & Etika Modern",
+                input: "15m SRS idiom & kolokasi tingkat lanjut; 20m podcast wawancara mendalam (long-form).",
+                output: "15m monolog reflektif 5 menit tentang perubahan sosial/teknologi; 10m esai mini 8 kalimat.",
+                milestone: "Mampu membahas topik abstrak di luar rutinitas sehari-hari dengan lancar."
+            },
+            {
+                week: "Minggu 22",
+                phase: "3",
+                phaseName: "Fase 3: B2 Fluency",
+                theme: "Pemahaman Multi-Aksen & Kecepatan Native Penuh",
+                input: "15m Sentence Mining ekspresi idiomatik UK/US/AUS; 20m diskusi panel 3–4 pembicara.",
+                output: "15m Shadowing pembicara cepat & merangkum perbedaan sudut pandang; 10m catatan nuansa.",
+                milestone: "Memahami 85–90% percakapan alami lintas aksen tanpa subtitle."
+            },
+            {
+                week: "Minggu 23",
+                phase: "3",
+                phaseName: "Fase 3: B2 Fluency",
+                theme: "Akurasi Tinggi & Penghapusan Kesalahan Berulang",
+                input: "15m review kartu SRS tersulit; 20m membaca artikel analisis mendalam (The Economist / HBR).",
+                output: "15m sesi debat 15 menit penuh + audit rekaman untuk self-correction; 10m perbaikan akhir.",
+                milestone: "Mampu mengoreksi kesalahan ucapan sendiri secara spontan saat berbicara."
+            },
+            {
+                week: "Minggu 24",
+                phase: "3",
+                phaseName: "Fase 3: B2 Fluency",
+                theme: "Graduasi B2 Capstone & Tes Diagnostik Akhir",
+                input: "15m review puncak 3.500+ frasa aktif; 20m mendengarkan kembali rekaman Minggu 1 vs Minggu 24.",
+                output: "15m rekaman 'Day-180 Capstone Talk' 7 menit tanpa skrip; 10m Audit KPI Bulan 6 & EF SET.",
+                milestone: "Mencapai Level B2 Fungsional terverifikasi & sistem belajar mandiri seumur hidup."
+            }
+        ];
+
+        // ==========================================
+        // 3. MONTHLY KPI MATRIX DATA (BULAN 1 - 6)
+        // ==========================================
+        const monthlyKPIs = [
+            {
+                month: "Bulan 01 (Minggu 1–4)",
+                level: "Target: A2 Dasar",
+                vocab: "450+ lexical chunks aktif di SRS dengan akurasi recall ≥ 80%.",
+                listening: "Memahami 75% dialog bertempo lambat-sedang pada topik keseharian.",
+                speaking: "Mampu berbicara 3–5 menit tentang diri, pekerjaan & rencana tanpa skrip.",
+                habit: "Minimal 24 dari 30 hari menyelesaikan blok 60 menit."
+            },
+            {
+                month: "Bulan 02 (Minggu 5–8)",
+                level: "Target: A2+ Solid",
+                vocab: "1.000+ frasa aktif mencakup transaksi, perbandingan & alasan.",
+                listening: "Memahami 70% video edukasi native kecepatan normal dengan transkrip.",
+                speaking: "Mampu bercakap interaktif 10 menit dengan AI pada skenario nyata.",
+                habit: "Zero 'Miss Twice': tidak pernah absen 2 hari berturut-turut."
+            },
+            {
+                month: "Bulan 03 (Minggu 9–12)",
+                level: "Target: B1 Functional",
+                vocab: "1.800+ frasa aktif termasuk discourse markers opini & storytelling.",
+                listening: "Memahami ide pokok podcast 6 menit tanpa melihat transkrip.",
+                speaking: "Mampu menyampaikan argumen terstruktur (PREP) selama 3 menit.",
+                habit: "Berhasil melewati Month-3 Plateau tanpa penurunan jam praktik."
+            },
+            {
+                month: "Bulan 04 (Minggu 13–16)",
+                level: "Target: B1+ Solid",
+                vocab: "2.400+ frasa aktif mencakup terminologi rapat kerja & berita.",
+                listening: "Memahami 80% konten minat pribadi di YouTube tanpa subtitle.",
+                speaking: "Kecepatan bicara stabil >110 WPM tanpa jeda menerjemahkan di kepala.",
+                habit: "100% sesi output dilakukan tanpa membaca catatan tertulis."
+            },
+            {
+                month: "Bulan 05 (Minggu 17–20)",
+                level: "Target: B1+ → B2",
+                vocab: "3.000+ frasa aktif termasuk pola kondisional & negosiasi.",
+                listening: "Memahami 85% presentasi profesional & wawancara kerja.",
+                speaking: "Mampu melakukan pitching 5 menit & simulasi negosiasi win-win.",
+                habit: "Mengumpulkan minimal 20 rekaman suara sebagai portofolio progres."
+            },
+            {
+                month: "Bulan 06 (Minggu 21–24)",
+                level: "Target: B2 CEFR",
+                vocab: "3.500+ keluarga kata & kolokasi profesional siap pakai.",
+                listening: "Memahami 85–90% diskusi native multi-aksen kecepatan normal.",
+                speaking: "Lulus Capstone Talk 7 menit spontan + skor EF SET di rentang B2.",
+                habit: "Transisi ke mode 'Lifestyle Immersion' 30–45 menit/hari."
+            }
+        ];
+
+        // ==========================================
+        // 4. RESOURCE TOOLKIT DATA ($0 COST)
+        // ==========================================
+        const resourceTools = [
+            {
+                name: "Anki (Desktop & AnkiWeb / AnkiDroid)",
+                category: "srs",
+                catLabel: "SRS & Kosakata",
+                cost: "100% Gratis",
+                role: "Mesin Spaced Repetition Utama",
+                strategy: "Jangan unduh dek ribuan kata acak. Buat dek pribadi berisi kalimat utuh dari materi yang Anda dengar/baca, lengkapi dengan audio TTS atau rekaman suara Anda sendiri."
+            },
+            {
+                name: "YouGlish (youglish.com)",
+                category: "srs",
+                catLabel: "SRS & Kosakata",
+                cost: "100% Gratis",
+                role: "Kamus Pelafalan & Konteks Nyata",
+                strategy: "Ketik frasa atau kata baru untuk mendengar langsung bagaimana ribuan penutur asli (US, UK, AUS) mengucapkannya dalam konteks video nyata."
+            },
+            {
+                name: "BBC Learning English (6 Minute English)",
+                category: "listening",
+                catLabel: "Podcast & Audio",
+                cost: "100% Gratis",
+                role: "Comprehensible Input Fase 1 & 2",
+                strategy: "Gunakan episode 6 menit setiap hari: dengarkan 1x tanpa transkrip untuk menangkap ide utama, lalu dengarkan 1x sambil membaca PDF transkrip untuk Sentence Mining."
+            },
+            {
+                name: "VOA Learning English",
+                category: "listening",
+                catLabel: "Podcast & Audio",
+                cost: "100% Gratis",
+                role: "Berita Bertempo Jelas & Artikulasi Tajam",
+                strategy: "Sangat efektif di Bulan 1–2 untuk melatih telinga membedakan batas antar kata sebelum beralih ke kecepatan berita BBC/NPR standar."
+            },
+            {
+                name: "ChatGPT / Gemini Voice Mode",
+                category: "speaking",
+                catLabel: "Speaking & AI Partner",
+                cost: "Gratis (Free Tier)",
+                role: "Partner Roleplay & Korektor 24/7",
+                strategy: "Gunakan fitur suara dengan prompt misi harian di atas untuk berlatih percakapan spontan tanpa rasa malu, lalu minta daftar 3 perbaikan frasa B2 di akhir sesi."
+            },
+            {
+                name: "Perekam Suara Bawaan Ponsel",
+                category: "speaking",
+                catLabel: "Speaking & AI Partner",
+                cost: "100% Gratis",
+                role: "Alat Audit 4-3-2 Fluency & Shadowing",
+                strategy: "Rekam suara Anda setiap hari selama 2–3 menit. Dengarkan kembali keesokan harinya untuk mendeteksi pengulangan kata atau pelafalan yang perlu diperhalus."
+            },
+            {
+                name: "Language Reactor (Ekstensi Chrome)",
+                category: "reading",
+                catLabel: "Reading & Grammar",
+                cost: "Gratis (Free Tier)",
+                role: "Subtitle Ganda Interaktif YouTube",
+                strategy: "Tampilkan subtitle bahasa Inggris & terjemahan secara bersamaan saat menonton YouTube. Klik kata asing untuk melihat arti instan dan ulangi kalimat dengan satu tombol."
+            },
+            {
+                name: "British Council LearnEnglish",
+                category: "reading",
+                catLabel: "Reading & Grammar",
+                cost: "100% Gratis",
+                role: "Latihan Grammar Fungsional & Business English",
+                strategy: "Gunakan modul B1/B2 Listening dan Business Magazine untuk mempelajari struktur rapat, negosiasi, dan korespondensi profesional disertai kuis mandiri."
+            },
+            {
+                name: "EF SET 50-Minute English Test",
+                category: "reading",
+                catLabel: "Reading & Grammar",
+                cost: "100% Gratis",
+                role: "Alat Ukur Diagnostik CEFR Terstandar",
+                strategy: "Ambil tes 50 menit ini pada Hari ke-1 (baseline), Hari ke-90 (evaluasi tengah), dan Hari ke-180 untuk memvalidasi pencapaian level B2 Anda."
+            }
+        ];
+
+        // ==========================================
+        // 5. PSYCHOLOGICAL TROUBLESHOOTING PROTOCOLS
+        // ==========================================
+        const troubleshootingProtocols = [
+            {
+                badge: "Krisis #1 • Bulan ke-3",
+                badgeColor: "bg-amber-50 text-amber-800 border-amber-200",
+                title: "Menembus 'Month-3 Learning Plateau' (Gurun Menengah)",
+                symptom: "Merasa kemampuan jalan di tempat setelah kemajuan pesat di Bulan 1–2; bosan dengan materi pemula namun kewalahan dengan film native.",
+                cause: "Di level A2→B1, peningkatan kosakata dari 1.000 ke 2.000 kata tidak terasa sedramatis 0 ke 1.000 kata pertama karena otak sedang membangun koneksi bawah sadar.",
+                protocol: [
+                    "Ganti 100% materi belajar generik ke 'Narrow Immersion': pilih 1 topik yang benar-benar Anda sukai (misal: teknologi, psikologi, bisnis, atau olahraga) selama 14 hari.",
+                    "Lakukan 'Time-Capsule Comparison': dengarkan kembali rekaman suara Anda di Minggu ke-1 dan bandingkan dengan rekaman hari ini untuk membuktikan kemajuan nyata.",
+                    "Naikkan kecepatan audio sebesar 1.1x selama 3 hari, lalu kembalikan ke 1.0x agar percakapan normal terasa jauh lebih lambat dan jelas."
+                ]
+            },
+            {
+                badge: "Krisis #2 • Hambatan Bicara",
+                badgeColor: "bg-rose-50 text-rose-800 border-rose-200",
+                title: "Speaking Anxiety & Tingginya 'Affective Filter'",
+                symptom: "Otak mendadak kosong (blank), jantung berdebar, dan takut salah grammar setiap kali harus berbicara dalam bahasa Inggris.",
+                cause: "Teori Affective Filter (Stephen Krashen): kecemasan dan perfeksionisme memblokir pusat produksi bahasa (area Broca) di otak.",
+                protocol: [
+                    "Terapkan aturan 'Fluency First, Accuracy Second': dilarang mengoreksi diri sendiri di tengah kalimat saat sesi output 15 menit.",
+                    "Siapkan 5 'Buying-Time Chunks' (seperti 'That's an interesting question, let me think...', 'How should I put this...') agar otak punya jeda berpikir alami.",
+                    "Mulai dari lingkungan tanpa penilaian: 7 hari pertama bicara hanya dengan perekam suara & AI Voice sebelum berbicara dengan manusia."
+                ]
+            },
+            {
+                badge: "Krisis #3 • Jadwal Padat",
+                badgeColor: "bg-sky-50 text-sky-800 border-sky-200",
+                title: "Kelelahan Kerja & Runtuhnya Rutinitas Harian",
+                symptom: "Lembur atau urusan mendadak membuat Anda melewatkan sesi 60 menit, lalu muncul rasa bersalah yang memicu berhenti total.",
+                cause: "Jebakan mentalitas 'All-or-Nothing' (semua atau tidak sama sekali) yang merusak konsistensi jangka panjang.",
+                protocol: [
+                    "Aktifkan 'Minimum Viable Day (MVD) 10 Menit': saat hari sangat sibuk, cukup kerjakan 5 menit review Anki + 5 menit mendengar podcast agar rantai kebiasaan tidak putus.",
+                    "Patuhi hukum 'Never Miss Twice': melewatkan 1 hari adalah kecelakaan jadwal; melewatkan 2 hari berturut-turut adalah awal kebiasaan baru untuk berhenti.",
+                    "Gunakan waktu 'Dead Time' (menyetir, antre, berjalan kaki) untuk Blok 2 (Listening) sehingga beban di rumah tinggal 30 menit."
+                ]
+            },
+            {
+                badge: "Krisis #4 • Beban Kognitif",
+                badgeColor: "bg-indigo-50 text-indigo-800 border-indigo-200",
+                title: "Mental Translation Loop (Menerjemahkan Kata per Kata)",
+                symptom: "Bicara sangat lambat karena menyusun kalimat bahasa Indonesia di kepala terlebih dahulu, lalu menerjemahkannya satu per satu.",
+                cause: "Terbiasa menghafal terjemahan kata terisolasi daripada pola kalimat utuh (lexical chunks).",
+                protocol: [
+                    "Ubah kartu Anki Anda: gunakan definisi bahasa Inggris sederhana, gambar, atau situasi konteks di sisi depan kartu—hindari terjemahan bahasa Indonesia sebisa mungkin.",
+                    "Lakukan 'Object Naming & Action Narration': sebutkan benda dan aktivitas di sekitar Anda langsung dalam bahasa Inggris selama 2 menit setiap pagi.",
+                    "Gunakan 4-3-2 Fluency Drill setiap hari Rabu untuk memaksa otak memotong jalur penerjemahan karena keterbatasan waktu."
+                ]
+            }
+        ];
+
+        // ==========================================
+        // 6. CEFR SELF-ASSESSMENT CHECKPOINTS (12 ITEMS)
+        // ==========================================
+        const assessmentItems = [
+            { id: "sa-1", phase: "A1/A2 • Bulan 1", text: "Saya dapat memperkenalkan diri, latar belakang pekerjaan, dan rutinitas harian secara lisan selama 3 menit tanpa membaca teks." },
+            { id: "sa-2", phase: "A1/A2 • Bulan 1", text: "Saya memahami 75%+ percakapan dasar berkecepatan jelas tentang topik keseharian dan jadwal kerja." },
+            { id: "sa-3", phase: "A2+ • Bulan 2", text: "Saya mampu menceritakan pengalaman masa lalu dan rencana masa depan dengan perubahan bentuk kata kerja yang tepat." },
+            { id: "sa-4", phase: "A2+ • Bulan 2", text: "Saya dapat menangani interaksi transaksional (perjalanan, pemesanan, komplain sopan) secara spontan." },
+            { id: "sa-5", phase: "B1 • Bulan 3", text: "Saya mampu menyampaikan opini pribadi secara runtut menggunakan struktur PREP (Point–Reason–Example–Point)." },
+            { id: "sa-6", phase: "B1 • Bulan 3", text: "Saya dapat menangkap ide utama podcast atau video edukasi berdurasi 6 menit tanpa melihat transkrip." },
+            { id: "sa-7", phase: "B1+ • Bulan 4", text: "Saya mampu berpartisipasi dalam rapat harian, memberikan update proyek, dan menyanggah ide secara diplomatis." },
+            { id: "sa-8", phase: "B1+ • Bulan 4", text: "Saya dapat menonton konten video sesuai bidang minat saya tanpa subtitle dan memahami 80%+ isinya." },
+            { id: "sa-9", phase: "B1+ → B2 • Bulan 5", text: "Saya mampu menggunakan kalimat pengandaian (If-clauses) untuk menganalisis risiko dan alternatif solusi kerja." },
+            { id: "sa-10", phase: "B1+ → B2 • Bulan 5", text: "Saya dapat membawakan presentasi ide berdurasi 5 menit dan menjawab pertanyaan tindak lanjut secara spontan." },
+            { id: "sa-11", phase: "B2 CEFR • Bulan 6", text: "Saya mampu berdiskusi tentang topik abstrak, tren industri, dan isu global dengan kosakata yang bervariasi tanpa menerjemahkan di kepala." },
+            { id: "sa-12", phase: "B2 CEFR • Bulan 6", text: "Saya telah menyelesaikan rekaman 'Day-180 Capstone Talk' 7 menit dan memverifikasi skor B2 melalui tes diagnostik." }
+        ];
+
+        // ==========================================
+        // 7. DAILY MISSION ENGINE (SENIN – MINGGU / HARI 1 – 180)
+        // ==========================================
+        let selectedMissionDay = 1;
+        let resetConfirmPending = false;
+        let resetConfirmTimeout = null;
+
+        const indonesianWeekdays = ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"];
+
+        // 7-Day Cognitive Cycle Mapped Explicitly from Monday (Senin) to Sunday (Minggu)
+        const dailyArchetypes = [
+            {
+                dayNum: 1,
+                weekday: "Senin",
+                energyTag: "Kickoff • High Focus",
+                label: "Senin • Chunk Acquisition",
+                focusTag: "Akuisisi Pola & Kosakata Inti",
+                titlePrefix: "Pola Kalimat & 15 Lexical Chunks",
+                b1Action: "Tambahkan 15 frasa kunci bertema minggu ini ke Anki lengkap dengan contoh kalimat utuh & audio pelafalan.",
+                b2Action: "Dengarkan materi input bertema minggu ini saat komuter/istirahat (2x putar: pertama tanpa teks untuk ide pokok, kedua sambil membaca transkrip).",
+                b3Action: "Ucapkan keras-keras ke-15 frasa baru masing-masing 3 kali dengan intonasi tegas (Mirror Drill).",
+                b4Action: "Tulis 5 kalimat orisinal tentang target kerja/aktivitas minggu ini menggunakan frasa yang baru dipelajari.",
+                speakingPrompt: "Introduce today's topic in your own words and use at least 4 new phrases you learned today to describe how it relates to your daily routine or work.",
+                starterChunk: "To kick off the week, one pattern I'm focusing on today is... / In my day-to-day work, this comes up when..."
+            },
+            {
+                dayNum: 2,
+                weekday: "Selasa",
+                energyTag: "Artikulasi & Ritme",
+                label: "Selasa • Phonetic Shadowing",
+                focusTag: "Kalibrasi Otot Bicara & Intonasi",
+                titlePrefix: "Shadowing Intensif & Connected Speech",
+                b1Action: "Review kartu jatuh tempo di Anki (10m) + tandai 10 frasa dari hari Senin yang paling sulit diucapkan (5m).",
+                b2Action: "Pilih klip audio/video native berdurasi 90 detik sesuai tema minggu ini. Lakukan Shadowing (meniru suara & jeda speaker secara bersamaan) selama 15 menit.",
+                b3Action: "Rekam suara Anda membaca/menirukan klip tersebut selama 2 menit, lalu bandingkan langsung dengan audio asli.",
+                b4Action: "Catat 3 kata/sambungan bunyi (linking sounds) yang pelafalannya masih kaku untuk dilatih besok pagi.",
+                speakingPrompt: "Summarize the 90-second audio clip you just shadowed without looking at the transcript. Focus on rhythm, stress, and natural pacing rather than perfection.",
+                starterChunk: "The main takeaway from what I just listened to is... / What stood out to me was..."
+            },
+            {
+                dayNum: 3,
+                weekday: "Rabu",
+                energyTag: "Mid-Week Fluency",
+                label: "Rabu • 4-3-2 Fluency Drill",
+                focusTag: "Akselerasi Kelancaran & Kecepatan",
+                titlePrefix: "4-3-2 Fluency Compression Drill",
+                b1Action: "Review SRS pagi (15m) dengan fokus memproduksi kalimat Inggris secara lisan saat melihat petunjuk konteks.",
+                b2Action: "Simak 1 episode podcast/video singkat bertema minggu ini sambil mencatat 5 kata kerja atau penghubung penting.",
+                b3Action: "Jalankan 4-3-2 Drill: Bicara tentang topik minggu ini selama 4 menit (rekam), ulangi ide yang sama dalam 3 menit, lalu padatkan menjadi 2 menit tanpa jeda!",
+                b4Action: "Dengarkan rekaman 2 menit terakhir Anda dan tulis 3 kalimat perbaikan struktur yang lebih rapi.",
+                speakingPrompt: "Explain the core theme of this week as if you are teaching a colleague over coffee. Deliver it in 4 minutes, then compress it into a sharp 2-minute version.",
+                starterChunk: "Let me break this down simply... / The bottom line here is that..."
+            },
+            {
+                dayNum: 4,
+                weekday: "Kamis",
+                energyTag: "Pola & Konteks",
+                label: "Kamis • Grammar & Sentence Mining",
+                focusTag: "Pola Tata Bahasa Fungsional",
+                titlePrefix: "Sentence Mining & Pattern Transformation",
+                b1Action: "Review Anki (10m) + ubah 8 kalimat dasar dari minggu ini ke bentuk lampau, masa depan, dan bentuk pertanyaan (5m).",
+                b2Action: "Baca 1 artikel pendek / transkrip video bertema minggu ini (Narrow Reading). Garis bawahi 10 kolokasi (pasangan kata alami).",
+                b3Action: "Latihan tanya-jawab mandiri: Ajukan 5 pertanyaan kritis tentang topik minggu ini dan jawab langsung secara lisan (masing-masing 45 detik).",
+                b4Action: "Tulis paragraf singkat (5–6 kalimat) menggabungkan minimal 4 kolokasi yang Anda temukan saat membaca.",
+                speakingPrompt: "Ask yourself 5 'Why' and 'How' questions related to this week's theme and answer each one out loud with a concrete example from your experience.",
+                starterChunk: "That brings up an important question: how do we...? / From my experience, the best way to handle this is..."
+            },
+            {
+                dayNum: 5,
+                weekday: "Jumat",
+                energyTag: "Simulasi Interaktif",
+                label: "Jumat • AI Roleplay Simulation",
+                focusTag: "Interaksi Spontan & Real-World",
+                titlePrefix: "Simulasi Percakapan Aktif bersama AI Tutor",
+                b1Action: "Pemanasan SRS (10m) + hafalkan 5 'Buying-Time Chunks' (frasa pengulur waktu alami agar tidak panik saat berpikir).",
+                b2Action: "Tonton dialog/wawancara nyata bertema minggu ini tanpa subtitle (10m), lalu cek bagian yang terlewat (10m).",
+                b3Action: "Buka ChatGPT/Gemini Voice Mode (atau chat suara). Jalankan roleplay interaktif selama 15 menit menggunakan prompt misi di bawah ini!",
+                b4Action: "Salin 5 koreksi atau kosakata lebih natural yang disarankan AI ke dalam deck Anki Anda.",
+                speakingPrompt: "Roleplay a realistic scenario based on this week's theme with an AI partner. Respond spontaneously without writing a script first, and ask at least 3 follow-up questions.",
+                starterChunk: "I see where you're coming from, though I'd also add... / Could you elaborate a bit more on...?"
+            },
+            {
+                dayNum: 6,
+                weekday: "Sabtu",
+                energyTag: "Weekend Deep Dive",
+                label: "Sabtu • PREP Opinion Challenge",
+                focusTag: "Struktur Argumen & Berpikir dalam Inggris",
+                titlePrefix: "Tantangan Monolog Opini (PREP Framework)",
+                b1Action: "Review seluruh kartu Anki minggu ini (15m) hingga tingkat akurasi di atas 85%.",
+                b2Action: "Konsumsi konten native berkecepatan normal (1.0x–1.1x) bertema minggu ini sambil melatih telinga tanpa menerjemahkan di kepala.",
+                b3Action: "Gunakan struktur PREP (Point - Reason - Example - Point) untuk menyampaikan opini Anda selama 3–4 menit non-stop tentang isu minggu ini.",
+                b4Action: "Tulis ringkasan argumen Anda dalam 5 kalimat dengan menggunakan frasa transisi (However, Furthermore, Consequently).",
+                speakingPrompt: "State a clear opinion on a topic from this week using PREP: state your Point, give your Reason, share a real Example, and restate your Point confidently.",
+                starterChunk: "In my view, the most effective approach is... / The main reason I say this is... / For instance..."
+            },
+            {
+                dayNum: 7,
+                weekday: "Minggu",
+                energyTag: "Audit & Recovery",
+                label: "Minggu • Weekly Audit & Immersion",
+                focusTag: "Konsolidasi Memori & Evaluasi Milestone",
+                titlePrefix: "Audit Milestone Mingguan & Light Immersion",
+                b1Action: "Bersihkan antrean review Anki (15m) — nol kartu tertunggak sebelum masuk hari Senin baru.",
+                b2Action: "Imersi santai akhir pekan (20m): Tonton video/podcast favorit Anda dalam bahasa Inggris murni untuk menikmati kemajuan pemahaman Anda.",
+                b3Action: "Rekam 'Weekly Capstone Voice Note' (3 menit) mendemonstrasikan milestone minggu ini, lalu bandingkan dengan rekaman Minggu 1.",
+                b4Action: "Isi catatan evaluasi di bagian Tracker dan centang kesiapan masuk ke minggu berikutnya.",
+                speakingPrompt: "Deliver a 3-minute capstone reflection demonstrating this week's milestone, plus explain one major improvement you noticed in your English this week.",
+                starterChunk: "Looking back at this week's practice, I'm now much more comfortable talking about... / Next week, I want to sharpen..."
+            }
+        ];
+
+        // Capstone Sprint for Days 169-180 (Final 12 Days after Week 24)
+        const finalSprintThemes = [
+            { title: "Simulasi Rapat Strategis Lintas Negara", milestone: "Memimpin diskusi & menyimpulkan keputusan rapat dalam B2 English." },
+            { title: "Presentasi Proyek & Pitching 7 Menit Tanpa Skrip", milestone: "Menyampaikan struktur masalah-solusi secara persuasif." },
+            { title: "Wawancara Kerja Komprehensif (Metode STAR)", milestone: "Menjawab 6 pertanyaan behavioral sulit dengan percaya diri." },
+            { title: "Negosiasi Win-Win & Penanganan Keberatan", milestone: "Menggunakan bahasa diplomatis & kondisional tingkat lanjut." },
+            { title: "Debat Isu Global & Teknologi Masa Depan", milestone: "Berargumen spontan pro-kontra dengan discourse markers B2." },
+            { title: "Storytelling Kepemimpinan & Manajemen Krisis", milestone: "Menceritakan studi kasus kompleks secara runtut & menarik." },
+            { title: "Audit Mendalam Multi-Aksen (US, UK, AUS, Global)", milestone: "Memahami 90% diskusi cepat tanpa teks bantuan." },
+            { title: "Polishing Akurasi & Penghapusan Fossilized Errors", milestone: "Self-correction otomatis saat berbicara spontan." },
+            { title: "Tes Diagnostik CEFR Resmi (EF SET 50 Menit)", milestone: "Mendapatkan skor terukur level B2 Upper-Intermediate." },
+            { title: "Gladi Resik Capstone Talk & Q&A 15 Menit", milestone: "Bicara 15 menit penuh tanpa jeda canggung." },
+            { title: "Rekaman 'Day-180 Capstone Talk' & Perbandingan Hari ke-1", milestone: "Bukti nyata transformasi A1/A2 → B2 tersimpan permanen." },
+            { title: "Graduasi 180 Hari & Desain Sistem Bilingual Seumur Hidup", milestone: "LULUS MASTERING ENGLISH 180 HARI (LEVEL B2)!" }
+        ];
+
+        function getMissionDataForDay(day) {
+            const safeDay = Math.min(180, Math.max(1, day));
+            const dayInWeekIdx = (safeDay - 1) % 7;
+            const archetype = dailyArchetypes[dayInWeekIdx];
+
+            if (safeDay <= 168) {
+                const weekIdx = Math.floor((safeDay - 1) / 7);
+                const weekObj = roadmapWeeks[weekIdx];
+                return {
+                    day: safeDay,
+                    weekday: archetype.weekday,
+                    energyTag: archetype.energyTag,
+                    weekLabel: weekObj.week,
+                    phaseName: weekObj.phaseName,
+                    phaseNum: weekObj.phase,
+                    theme: weekObj.theme,
+                    milestone: weekObj.milestone,
+                    archetypeLabel: archetype.label,
+                    focusTag: archetype.focusTag,
+                    missionTitle: `${archetype.titlePrefix}: ${weekObj.theme}`,
+                    blocks: [
+                        { time: "15 Menit • Pagi", name: "Blok 1: SRS & Lexical Chunks", desc: archetype.b1Action, color: "teal" },
+                        { time: "20 Menit • Siang", name: "Blok 2: Comprehensible Input", desc: `${archetype.b2Action} (Konteks Minggu: ${weekObj.input})`, color: "sky" },
+                        { time: "15 Menit • Sore", name: "Blok 3: Forced Speaking Output", desc: `${archetype.b3Action} (Target Output: ${weekObj.output})`, color: "amber" },
+                        { time: "10 Menit • Malam", name: "Blok 4: Active Recall Journal", desc: archetype.b4Action, color: "rose" }
+                    ],
+                    speakingPrompt: `[${archetype.weekday} • Topik: ${weekObj.theme}] ${archetype.speakingPrompt}`,
+                    starterChunk: archetype.starterChunk,
+                    aiTutorPrompt: `Act as my friendly English speaking coach. Today is ${archetype.weekday} (Day ${safeDay} of my 180-day program). The weekly theme is "${weekObj.theme}" (${weekObj.phaseName}) and today's focus is "${archetype.focusTag}". Please start a short, realistic conversation with me about this topic. Keep your replies concise (2-3 sentences), ask me follow-up questions to push me to speak more, and give me 3 gentle corrections or better B2 phrases at the end.`
+                };
+            } else {
+                const sprintIdx = safeDay - 169;
+                const sprintObj = finalSprintThemes[sprintIdx];
+                return {
+                    day: safeDay,
+                    weekday: archetype.weekday,
+                    energyTag: "Capstone Sprint",
+                    weekLabel: "Fase Final (Hari 169–180)",
+                    phaseName: "Fase 3: B2 Capstone Sprint",
+                    phaseNum: "3",
+                    theme: sprintObj.title,
+                    milestone: sprintObj.milestone,
+                    archetypeLabel: `${archetype.weekday} • Capstone ${sprintIdx + 1}/12`,
+                    focusTag: "Integrasi Penuh B2 Upper-Intermediate",
+                    missionTitle: `B2 Capstone (${archetype.weekday}): ${sprintObj.title}`,
+                    blocks: [
+                        { time: "15 Menit • Pagi", name: "Blok 1: Aktivasi Idiom & Discourse Markers B2", desc: "Review kartu SRS tingkat lanjut + siapkan 10 frasa transisi profesional untuk topik hari ini.", color: "teal" },
+                        { time: "20 Menit • Siang", name: "Blok 2: Native Immersion Tanpa Teks", desc: "Simak diskusi/berita/presentasi profesional native kecepatan normal terkait skenario hari ini.", color: "sky" },
+                        { time: "15 Menit • Sore", name: "Blok 3: Unscripted B2 Simulation", desc: `Lakukan simulasi bicara penuh tanpa skrip untuk mencapai target: ${sprintObj.milestone}`, color: "amber" },
+                        { time: "10 Menit • Malam", name: "Blok 4: Self-Audit & Polishing", desc: "Evaluasi rekaman Anda, catat 3 ekspresi yang bisa ditingkatkan ke level B2/C1.", color: "rose" }
+                    ],
+                    speakingPrompt: `[${archetype.weekday} • B2 Capstone: ${sprintObj.title}] Deliver an unscripted 5-minute response or simulation demonstrating: ${sprintObj.milestone}`,
+                    starterChunk: "Taking all factors into consideration, I'd like to propose... / That being said, we also need to account for...",
+                    aiTutorPrompt: `Act as an executive English communication coach evaluating me at CEFR B2 level. Today is ${archetype.weekday} (Day ${safeDay} - Final Capstone Sprint), and our scenario is "${sprintObj.title}". Challenge me with realistic follow-up questions, push me to justify my reasoning, and evaluate my fluency and vocabulary range.`
+                };
+            }
+        }
+
+        function populateMissionSelect() {
+            const select = document.getElementById('mission-day-select');
+            if (!select) return;
+            let options = '';
+            for (let d = 1; d <= 180; d++) {
+                const isDone = !!(trackerState.completedDays && trackerState.completedDays[d]);
+                const weekdayName = dailyArchetypes[(d - 1) % 7].weekday;
+                const weekNum = d <= 168 ? `Minggu ${Math.floor((d - 1) / 7) + 1}` : 'Capstone B2';
+                options += `<option value="${d}" class="text-slate-900">${weekdayName} • Hari ${d} (${weekNum}) ${isDone ? '✓' : ''}</option>`;
+            }
+            select.innerHTML = options;
+            select.value = selectedMissionDay;
+        }
+
+        function renderMissionMap() {
+            const grid = document.getElementById('mission-map-grid');
+            if (!grid) return;
+            let html = '';
+            for (let d = 1; d <= 180; d++) {
+                const isDone = !!(trackerState.completedDays && trackerState.completedDays[d]);
+                const isSelected = d === selectedMissionDay;
+                const weekdayName = dailyArchetypes[(d - 1) % 7].weekday;
+                let btnClass = 'bg-slate-800/90 text-slate-300 border-slate-700 hover:bg-slate-700';
+                if (isDone) {
+                    btnClass = 'bg-emerald-500 text-slate-950 font-extrabold border-emerald-400';
+                }
+                if (isSelected) {
+                    btnClass += ' ring-2 ring-white scale-105 z-10';
+                }
+                html += `<button type="button" onclick="selectMissionDay(${d})" class="h-7 rounded-md text-[11px] border transition flex items-center justify-center cursor-pointer ${btnClass}" title="${weekdayName} • Hari ke-${d}">${d}</button>`;
+            }
+            grid.innerHTML = html;
+        }
+
+        function renderWeeklyMonSunGrid() {
+            const grid = document.getElementById('weekly-mon-sun-grid');
+            const heading = document.getElementById('mon-sun-heading');
+            if (!grid) return;
+
+            const startDayOfBlock = Math.floor((selectedMissionDay - 1) / 7) * 7 + 1;
+            const endDayOfBlock = Math.min(180, startDayOfBlock + 6);
+            const weekNumber = Math.floor((selectedMissionDay - 1) / 7) + 1;
+
+            if (heading) {
+                heading.textContent = weekNumber <= 24
+                    ? `Jadwal Misi Harian: Senin – Minggu (Minggu ke-${weekNumber})`
+                    : `Jadwal Misi Harian: Senin – Jumat (Final B2 Capstone Sprint)`;
+            }
+
+            let html = '';
+            for (let d = startDayOfBlock; d <= endDayOfBlock; d++) {
+                const archetype = dailyArchetypes[(d - 1) % 7];
+                const isDone = !!(trackerState.completedDays && trackerState.completedDays[d]);
+                const isSelected = d === selectedMissionDay;
+
+                let cardStyle = 'bg-white border-slate-200 hover:border-teal-400 text-slate-800';
+                let dayBadgeStyle = 'bg-slate-100 text-slate-700';
+                let subTextStyle = 'text-slate-500';
+
+                if (isSelected) {
+                    cardStyle = 'bg-slate-900 border-slate-900 text-white shadow-md ring-2 ring-teal-500/40';
+                    dayBadgeStyle = 'bg-teal-500 text-slate-950';
+                    subTextStyle = 'text-slate-300';
+                } else if (isDone) {
+                    cardStyle = 'bg-emerald-50/80 border-emerald-300 text-slate-900 hover:border-emerald-500';
+                    dayBadgeStyle = 'bg-emerald-600 text-white';
+                    subTextStyle = 'text-emerald-800';
+                }
+
+                html += `
+                    <button type="button" onclick="selectMissionDay(${d})" class="text-left p-3.5 rounded-2xl border transition flex flex-col justify-between gap-2 cursor-pointer ${cardStyle}">
+                        <div>
+                            <div class="flex items-center justify-between gap-1 mb-1.5">
+                                <span class="px-2 py-0.5 rounded-md text-[11px] font-extrabold uppercase tracking-wide ${dayBadgeStyle}">${archetype.weekday}</span>
+                                <span class="text-[11px] font-bold ${subTextStyle}">Hari ${d} ${isDone ? '✓' : ''}</span>
+                            </div>
+                            <div class="font-bold text-xs leading-snug">${archetype.focusTag}</div>
+                        </div>
+                        <div class="text-[10px] font-semibold ${subTextStyle} pt-1 border-t ${isSelected ? 'border-slate-700' : 'border-slate-200/70'}">
+                            ${archetype.energyTag} • 60m
+                        </div>
+                    </button>
+                `;
+            }
+            grid.innerHTML = html;
+        }
+
+        function renderMissionBriefing() {
+            const container = document.getElementById('mission-briefing-container');
+            if (!container) return;
+
+            const m = getMissionDataForDay(selectedMissionDay);
+            const isCompleted = !!(trackerState.completedDays && trackerState.completedDays[m.day]);
+
+            let phaseBadgeColor = 'bg-emerald-100 text-emerald-800 border-emerald-200';
+            if (m.phaseNum === '2') phaseBadgeColor = 'bg-amber-100 text-amber-800 border-amber-200';
+            if (m.phaseNum === '3') phaseBadgeColor = 'bg-indigo-100 text-indigo-800 border-indigo-200';
+
+            const colorMap = {
+                teal: 'border-l-teal-500 bg-teal-50/40',
+                sky: 'border-l-sky-500 bg-sky-50/40',
+                amber: 'border-l-amber-500 bg-amber-50/40',
+                rose: 'border-l-rose-500 bg-rose-50/40'
+            };
+            const savedDayNote = (trackerState.dailyJournals && trackerState.dailyJournals[m.day]) || '';
+
+            container.innerHTML = `
+                <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-4 pb-6 border-b border-slate-200">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-2.5">
+                            <span class="px-3 py-1 rounded-lg bg-teal-600 text-white text-xs font-extrabold uppercase tracking-wide">${m.weekday}</span>
+                            <span class="px-3 py-1 rounded-lg bg-slate-900 text-white text-xs font-extrabold tracking-wide">HARI #${String(m.day).padStart(3, '0')}</span>
+                            <span class="px-2.5 py-1 rounded-lg border text-xs font-bold ${phaseBadgeColor}">${m.phaseName} • ${m.weekLabel}</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">${m.focusTag}</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug">${m.missionTitle}</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1.5">
+                            <strong class="text-slate-800">Target Milestone Minggu Ini:</strong> ${m.milestone}
+                        </p>
+                    </div>
+
+                    <div class="shrink-0 no-print">
+                        <button type="button" onclick="toggleMissionComplete(${m.day})" class="w-full sm:w-auto px-5 py-3 rounded-xl font-bold text-sm transition shadow-sm flex items-center justify-center gap-2 cursor-pointer ${
+                            isCompleted
+                                ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
+                                : 'bg-teal-600 hover:bg-teal-700 text-white'
+                        }">
+                            <i data-lucide="${isCompleted ? 'check-circle-2' : 'circle-check'}" class="w-4 h-4"></i>
+                            ${isCompleted ? `Misi ${m.weekday} (Hari ${m.day}) Selesai ✓` : `Selesaikan Misi ${m.weekday}`}
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 4-Block Daily Action Steps -->
+                <div class="mt-6">
+                    <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">Rincian Eksekusi Misi (Total 60 Menit)</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        ${m.blocks.map(b => `
+                            <div class="p-4 rounded-2xl border border-slate-200 border-l-4 ${colorMap[b.color]}">
+                                <div class="flex items-center justify-between gap-2 mb-1">
+                                    <span class="font-bold text-slate-900 text-sm">${b.name}</span>
+                                    <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-600">${b.time}</span>
+                                </div>
+                                <p class="text-xs text-slate-700 leading-relaxed mt-1.5">${b.desc}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <!-- Daily Speaking Prompt & AI Tutor Box -->
+                <div class="mt-6 bg-slate-900 text-white rounded-2xl p-5 sm:p-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+                        <div class="flex items-center gap-2">
+                            <span class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-300 flex items-center justify-center">
+                                <i data-lucide="mic" class="w-4 h-4"></i>
+                            </span>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300 block">Tantangan Speaking Hari Ini</span>
+                                <h4 class="font-bold text-sm sm:text-base text-white">Solo Monolog / AI Voice Roleplay Prompt</h4>
+                            </div>
+                        </div>
+                        <button type="button" onclick="copyDailyAiPrompt()" class="px-3.5 py-2 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-xs transition flex items-center gap-1.5 self-start sm:self-auto no-print cursor-pointer">
+                            <i data-lucide="copy" class="w-3.5 h-3.5"></i> Salin Prompt AI Tutor
+                        </button>
+                    </div>
+
+                    <p class="text-xs sm:text-sm text-slate-200 bg-slate-800/90 border border-slate-700 rounded-xl p-3.5 leading-relaxed">
+                        "${m.speakingPrompt}"
+                    </p>
+
+                    <div class="mt-3 text-xs text-slate-300 flex flex-col sm:flex-row sm:items-center gap-1.5">
+                        <span class="font-bold text-teal-300 shrink-0">Starter Chunks (Kalimat Pembuka):</span>
+                        <span class="italic text-slate-300">"${m.starterChunk}"</span>
+                    </div>
+                </div>
+
+                <!-- Auto-Saved Daily Learning Note -->
+                <div class="mt-5 bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200">
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <label for="daily-mission-journal" class="text-xs font-extrabold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                            <i data-lucide="pen-line" class="w-3.5 h-3.5 text-teal-600"></i>
+                            Catatan & Kosakata Baru (${m.weekday} • Hari ke-${m.day})
+                        </label>
+                        <span id="mission-note-autosave" class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                            Tersimpan Otomatis
+                        </span>
+                    </div>
+                    <textarea id="daily-mission-journal" rows="2" oninput="handleDailyJournalInput(${m.day}, this.value)" placeholder="Tuliskan 3-5 frasa baru, koreksi AI, atau ringkasan latihan bicara Anda hari ini... (otomatis tersimpan saat mengetik)" class="w-full rounded-xl border border-slate-300 p-3 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500 bg-white">${escapeHtml(savedDayNote)}</textarea>
+                </div>
+            `;
+
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        }
+
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        function handleDailyJournalInput(day, value) {
+            if (!trackerState.dailyJournals) trackerState.dailyJournals = {};
+            trackerState.dailyJournals[day] = value;
+            saveTrackerState(true);
+        }
+
+        function selectMissionDay(day) {
+            selectedMissionDay = Math.min(180, Math.max(1, day));
+            populateMissionSelect();
+            renderWeeklyMonSunGrid();
+            renderMissionMap();
+            renderMissionBriefing();
+        }
+
+        function jumpToTodayWeekday() {
+            const jsDay = new Date().getDay(); // 0=Sun, 1=Mon..6=Sat
+            const monBasedOffset = jsDay === 0 ? 6 : jsDay - 1; // 0=Senin .. 6=Minggu
+            const currentWeekStart = Math.floor(((trackerState.day || 1) - 1) / 7) * 7 + 1;
+            const targetDay = Math.min(180, currentWeekStart + monBasedOffset);
+            const todayName = indonesianWeekdays[jsDay];
+            selectMissionDay(targetDay);
+            showToast(`Menampilkan misi hari ${todayName} (Hari ke-${targetDay}).`);
+        }
+
+        function jumpToActiveTrackerDay() {
+            selectMissionDay(trackerState.day || 1);
+            const weekdayName = dailyArchetypes[(selectedMissionDay - 1) % 7].weekday;
+            showToast(`Menampilkan Misi ${weekdayName} • Hari ke-${selectedMissionDay}.`);
+        }
+
+        function toggleMissionMap() {
+            const mapEl = document.getElementById('mission-180-map');
+            if (mapEl) {
+                mapEl.classList.toggle('hidden');
+                renderMissionMap();
+            }
+        }
+
+        function toggleMissionComplete(day) {
+            if (!trackerState.completedDays) trackerState.completedDays = {};
+            const currentlyDone = !!trackerState.completedDays[day];
+            const weekdayName = dailyArchetypes[(day - 1) % 7].weekday;
+
+            if (currentlyDone) {
+                delete trackerState.completedDays[day];
+                showToast(`Status selesai untuk Misi ${weekdayName} (Hari ke-${day}) dibatalkan.`);
+            } else {
+                trackerState.completedDays[day] = true;
+                if (day === trackerState.day && trackerState.day < 180) {
+                    trackerState.day = day + 1;
+                    trackerState.dailyTasks = {};
+                }
+                showToast(`Luar biasa! Misi ${weekdayName} (Hari ke-${day}) tuntas (+100 Mastery XP).`);
+            }
+
+            saveTrackerState();
+            updateMissionStatsUI();
+            populateMissionSelect();
+            renderWeeklyMonSunGrid();
+            renderMissionMap();
+            renderMissionBriefing();
+            updateTrackerUI();
+        }
+
+        function updateMissionStatsUI() {
+            const completedCount = trackerState.completedDays ? Object.keys(trackerState.completedDays).length : 0;
+            const countEl = document.getElementById('mission-completed-count');
+            const xpEl = document.getElementById('mission-xp-count');
+            const trackerSummaryEl = document.getElementById('tracker-missions-summary');
+
+            if (countEl) countEl.textContent = `${completedCount} / 180`;
+            if (xpEl) xpEl.textContent = `${completedCount * 100} XP`;
+            if (trackerSummaryEl) trackerSummaryEl.textContent = `${completedCount} Misi Tuntas`;
+        }
+
+        // ==========================================
+        // 8. RENDERERS FOR SECTIONS 2, 3, 4, 5, 6
+        // ==========================================
+        function renderChapters(partFilter = 'all') {
+            const grid = document.getElementById('chapters-grid');
+            if (!grid) return;
+            const filtered = partFilter === 'all' ? ebookChapters : ebookChapters.filter(c => c.part === partFilter);
+
+            grid.innerHTML = filtered.map(chap => `
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between hover:border-indigo-300 transition">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-white text-xs font-extrabold">${chap.num}</span>
+                            <span class="text-[11px] font-semibold text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-md">${chap.partLabel.split(':')[0]}</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-base leading-snug mb-2">${chap.title}</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">${chap.summary}</p>
+                    </div>
+                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-700">
+                        <strong class="text-slate-900 block mb-0.5">Output Praktis:</strong>
+                        ${chap.keyTakeaway}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderRoadmap(phaseFilter = 'all', searchQuery = '') {
+            const tbody = document.getElementById('roadmap-tbody');
+            if (!tbody) return;
+            const q = searchQuery.toLowerCase().trim();
+
+            const filtered = roadmapWeeks.filter(w => {
+                const matchPhase = phaseFilter === 'all' || w.phase === phaseFilter;
+                const matchSearch = !q ||
+                    w.week.toLowerCase().includes(q) ||
+                    w.theme.toLowerCase().includes(q) ||
+                    w.input.toLowerCase().includes(q) ||
+                    w.output.toLowerCase().includes(q) ||
+                    w.milestone.toLowerCase().includes(q);
+                return matchPhase && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="5" class="py-8 text-center text-slate-500 text-sm">Tidak ada minggu yang cocok dengan pencarian Anda.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map(w => {
+                let badgeClass = "bg-emerald-100 text-emerald-800";
+                if (w.phase === "2") badgeClass = "bg-amber-100 text-amber-800";
+                if (w.phase === "3") badgeClass = "bg-indigo-100 text-indigo-800";
+
+                return `
+                    <tr class="hover:bg-slate-50/90 transition align-top">
+                        <td class="py-4 px-4">
+                            <span class="font-extrabold text-slate-900 block">${w.week}</span>
+                            <span class="inline-block mt-1 px-2 py-0.5 rounded text-[11px] font-bold ${badgeClass}">${w.phaseName}</span>
+                        </td>
+                        <td class="py-4 px-4 font-semibold text-slate-900 text-xs sm:text-sm leading-snug">${w.theme}</td>
+                        <td class="py-4 px-4 text-xs text-slate-600 leading-relaxed">${w.input}</td>
+                        <td class="py-4 px-4 text-xs text-slate-600 leading-relaxed">${w.output}</td>
+                        <td class="py-4 px-4 text-xs font-medium text-teal-800 bg-teal-50/40">${w.milestone}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function renderKPIs() {
+            const grid = document.getElementById('kpi-cards-grid');
+            if (!grid) return;
+            grid.innerHTML = monthlyKPIs.map(k => `
+                <div class="rounded-2xl p-5 bg-slate-50 border border-slate-200/90 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-slate-900">${k.month}</span>
+                            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-teal-600 text-white">${k.level}</span>
+                        </div>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li><strong class="text-slate-900">Kosakata:</strong> ${k.vocab}</li>
+                            <li><strong class="text-slate-900">Listening:</strong> ${k.listening}</li>
+                            <li><strong class="text-slate-900">Speaking:</strong> ${k.speaking}</li>
+                            <li><strong class="text-slate-900">Konsistensi:</strong> ${k.habit}</li>
+                        </ul>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderTools(catFilter = 'all') {
+            const grid = document.getElementById('tools-grid');
+            if (!grid) return;
+            const filtered = catFilter === 'all' ? resourceTools : resourceTools.filter(t => t.category === catFilter);
+
+            grid.innerHTML = filtered.map(tool => `
+                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2.5">
+                            <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-sky-800 border border-sky-200 text-[11px] font-bold">${tool.catLabel}</span>
+                            <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">${tool.cost}</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-base mb-1">${tool.name}</h3>
+                        <p class="text-xs font-semibold text-slate-500 mb-3">${tool.role}</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-700 leading-relaxed">
+                        <strong class="text-slate-900 block mb-1">Strategi Taktis:</strong>
+                        ${tool.strategy}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderTroubleshooting() {
+            const grid = document.getElementById('troubleshooting-grid');
+            if (!grid) return;
+            grid.innerHTML = troubleshootingProtocols.map(item => `
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                    <span class="inline-block px-3 py-1 rounded-full text-xs font-bold border ${item.badgeColor} mb-3">${item.badge}</span>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">${item.title}</h3>
+                    <div class="space-y-2 text-xs text-slate-600 mb-4">
+                        <p><strong class="text-slate-900">Gejala:</strong> ${item.symptom}</p>
+                        <p><strong class="text-slate-900">Akar Kognitif:</strong> ${item.cause}</p>
+                    </div>
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70">
+                        <span class="text-xs font-bold uppercase tracking-wider text-teal-800 block mb-2">Protokol Intervensi Segera:</span>
+                        <ul class="space-y-2 text-xs text-slate-700 list-disc pl-4">
+                            ${item.protocol.map(step => `<li>${step}</li>`).join('')}
+                        </ul>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderSelfAssessment() {
+            const container = document.getElementById('self-assessment-list');
+            if (!container) return;
+
+            container.innerHTML = assessmentItems.map(item => {
+                const isChecked = !!(trackerState.assessments && trackerState.assessments[item.id]);
+                return `
+                    <label class="flex items-start gap-3 p-3.5 rounded-xl bg-white border ${isChecked ? 'border-teal-400 bg-teal-50/30' : 'border-slate-200'} cursor-pointer hover:border-teal-400 transition">
+                        <input type="checkbox" class="sa-checkbox mt-1 w-4 h-4 accent-teal-600 rounded" data-id="${item.id}" ${isChecked ? 'checked' : ''}>
+                        <div class="text-xs">
+                            <span class="inline-block px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-bold text-[10px] uppercase tracking-wider mb-1">${item.phase}</span>
+                            <span class="text-slate-800 font-medium block leading-relaxed">${item.text}</span>
+                        </div>
+                    </label>
+                `;
+            }).join('');
+
+            container.querySelectorAll('.sa-checkbox').forEach(cb => {
+                cb.addEventListener('change', (e) => {
+                    if (!trackerState.assessments) trackerState.assessments = {};
+                    trackerState.assessments[e.target.dataset.id] = e.target.checked;
+                    saveTrackerState(false);
+                    updateTrackerUI();
+                    renderSelfAssessment();
+                });
+            });
+        }
+
+        // ==========================================
+        // 9. INTERACTIVE FILTER HANDLERS
+        // ==========================================
+        let currentPhase = 'all';
+
+        function filterChapters(part) {
+            document.querySelectorAll('.chap-filter-btn').forEach(btn => {
+                if (btn.dataset.part === part) {
+                    btn.className = "chap-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-slate-900 text-white transition cursor-pointer";
+                } else {
+                    btn.className = "chap-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer";
+                }
+            });
+            renderChapters(part);
+        }
+
+        function filterRoadmap(phase) {
+            currentPhase = phase;
+            document.querySelectorAll('.phase-btn').forEach(btn => {
+                if (btn.dataset.phase === phase) {
+                    btn.classList.add('tab-active');
+                    btn.classList.remove('text-slate-700');
+                } else {
+                    btn.classList.remove('tab-active');
+                    btn.classList.add('text-slate-700');
+                }
+            });
+            const searchInput = document.getElementById('roadmap-search');
+            const q = searchInput ? searchInput.value : '';
+            renderRoadmap(currentPhase, q);
+        }
+
+        function filterTools(cat) {
+            document.querySelectorAll('.tool-filter-btn').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = "tool-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-slate-900 text-white transition cursor-pointer";
+                } else {
+                    btn.className = "tool-filter-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition cursor-pointer";
+                }
+            });
+            renderTools(cat);
+        }
+
+        // ==========================================
+        // 10. TRACKER, CLIPBOARD & TOAST UTILITIES
+        // ==========================================
+        let trackerState = {
+            day: 1,
+            dailyTasks: {},
+            completedDays: {},
+            assessments: {},
+            notes: '',
+            dailyJournals: {}
+        };
+
+        function loadFromLocalStorage() {
+            try {
+                const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    trackerState = {
+                        day: parsed.day || 1,
+                        dailyTasks: parsed.dailyTasks || {},
+                        completedDays: parsed.completedDays || {},
+                        assessments: parsed.assessments || {},
+                        notes: parsed.notes || '',
+                        dailyJournals: parsed.dailyJournals || {},
+                        _hydrated: true
+                    };
+                    selectedMissionDay = trackerState.day || 1;
+                }
+            } catch (e) {
+                console.warn('LocalStorage tidak tersedia:', e);
+            }
+        }
+
+        function saveToLocalStorage() {
+            try {
+                const payload = {
+                    day: trackerState.day || 1,
+                    dailyTasks: trackerState.dailyTasks || {},
+                    completedDays: trackerState.completedDays || {},
+                    assessments: trackerState.assessments || {},
+                    notes: trackerState.notes || '',
+                    dailyJournals: trackerState.dailyJournals || {},
+                    updatedAt: new Date().toISOString()
+                };
+                localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(payload));
+            } catch (e) {
+                console.warn('Gagal menyimpan ke LocalStorage:', e);
+            }
+        }
+
+        function showToast(message) {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+
+            const toast = document.createElement('div');
+            toast.className = 'bg-slate-900 text-white text-xs font-medium px-4 py-3 rounded-xl shadow-lg border border-slate-700 flex items-center gap-2.5 transition-all duration-300 opacity-0 translate-y-2 pointer-events-auto';
+            toast.innerHTML = `<span class="w-2 h-2 rounded-full bg-teal-400 shrink-0"></span><span>${message}</span>`;
+
+            container.appendChild(toast);
+            requestAnimationFrame(() => {
+                toast.classList.remove('opacity-0', 'translate-y-2');
+            });
+
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => toast.remove(), 300);
+            }, 3500);
+        }
+
+        function copyTextToClipboard(text, successMessage) {
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                const ok = document.execCommand('copy');
+                document.body.removeChild(textarea);
+                if (ok) {
+                    showToast(successMessage);
+                } else {
+                    showToast('Gagal menyalin teks secara otomatis. Silakan salin manual.');
+                }
+            } catch (err) {
+                showToast('Gagal menyalin teks ke clipboard.');
+            }
+        }
+
+        function copyDailyAiPrompt() {
+            const m = getMissionDataForDay(selectedMissionDay);
+            copyTextToClipboard(
+                m.aiTutorPrompt,
+                `Prompt AI Tutor untuk ${m.weekday} (Hari ke-${m.day}) berhasil disalin!`
+            );
+        }
+
+        function copyProgressReport() {
+            const completedCount = trackerState.completedDays ? Object.keys(trackerState.completedDays).length : 0;
+            const checkedCount = Object.values(trackerState.assessments).filter(Boolean).length;
+            const pct = Math.round((checkedCount / assessmentItems.length) * 100);
+            let totalMins = 0;
+            document.querySelectorAll('.daily-task').forEach(cb => {
+                if (cb.checked) totalMins += parseInt(cb.dataset.mins, 10);
+            });
+
+            const report = [
+                `=== LAPORAN PROGRES MASTERING ENGLISH 180 HARI ===`,
+                `Hari Aktif: Hari ke-${trackerState.day} / 180`,
+                `Total Misi Tuntas: ${completedCount} / 180 (${completedCount * 100} Mastery XP)`,
+                `Checklist Harian Hari Ini: ${totalMins} / 60 Menit`,
+                `Kesiapan Kompetensi CEFR B2: ${pct}% (${checkedCount}/${assessmentItems.length} indikator)`,
+                `Catatan Evaluasi: ${trackerState.notes ? trackerState.notes : '-'}`
+            ].join('\n');
+
+            copyTextToClipboard(report, 'Laporan progres lengkap berhasil disalin ke clipboard!');
+        }
+
+        async function persistProgressNow() {
+            saveToLocalStorage();
+            const timeStr = new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+
+            if (!currentUser || !db) {
+                setAutoSaveStatus('saved', `Tersimpan otomatis (${timeStr})`);
+                return;
+            }
+            try {
+                const progressDocRef = doc(db, 'artifacts', appId, 'users', currentUser.uid, 'learning_progress', 'state');
+                await setDoc(progressDocRef, {
+                    day: trackerState.day || 1,
+                    dailyTasks: trackerState.dailyTasks || {},
+                    completedDays: trackerState.completedDays || {},
+                    assessments: trackerState.assessments || {},
+                    notes: trackerState.notes || '',
+                    dailyJournals: trackerState.dailyJournals || {},
+                    updatedAt: new Date().toISOString()
+                }, { merge: true });
+                setAutoSaveStatus('saved', `Tersimpan otomatis (${timeStr})`);
+            } catch (e) {
+                console.error('Gagal menyimpan progres ke cloud:', e);
+                setAutoSaveStatus('saved', `Tersimpan lokal (${timeStr})`);
+            }
+        }
+
+        function saveTrackerState(debounced = false) {
+            saveToLocalStorage();
+            setAutoSaveStatus('saving', 'Menyimpan otomatis...');
+            clearTimeout(saveDebounceTimer);
+            if (debounced) {
+                saveDebounceTimer = setTimeout(() => {
+                    persistProgressNow();
+                }, 500);
+            } else {
+                persistProgressNow();
+            }
+        }
+
+        function refreshAllProgressUI() {
+            updateTrackerUI();
+            renderSelfAssessment();
+            populateMissionSelect();
+            renderWeeklyMonSunGrid();
+            renderMissionMap();
+            renderMissionBriefing();
+        }
+
+        async function initCloudPersistence() {
+            if (!auth || !db) {
+                setAutoSaveStatus('saved', 'Auto-Save Browser Aktif');
+                return;
+            }
+
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+            } catch (authErr) {
+                console.error('Autentikasi cloud gagal:', authErr);
+                setAutoSaveStatus('saved', 'Auto-Save Browser Aktif');
+                return;
+            }
+
+            onAuthStateChanged(auth, (user) => {
+                currentUser = user;
+                if (!user) return;
+
+                if (unsubscribeSnapshot) unsubscribeSnapshot();
+                const progressDocRef = doc(db, 'artifacts', appId, 'users', user.uid, 'learning_progress', 'state');
+
+                unsubscribeSnapshot = onSnapshot(progressDocRef, (snap) => {
+                    if (snap.exists()) {
+                        const data = snap.data();
+                        const isFirstLoad = !trackerState._cloudHydrated;
+                        trackerState = {
+                            day: data.day || trackerState.day || 1,
+                            dailyTasks: data.dailyTasks || trackerState.dailyTasks || {},
+                            completedDays: data.completedDays || trackerState.completedDays || {},
+                            assessments: data.assessments || trackerState.assessments || {},
+                            notes: data.notes !== undefined ? data.notes : (trackerState.notes || ''),
+                            dailyJournals: data.dailyJournals || trackerState.dailyJournals || {},
+                            _hydrated: true,
+                            _cloudHydrated: true
+                        };
+                        saveToLocalStorage();
+                        if (isFirstLoad) {
+                            selectedMissionDay = trackerState.day || 1;
+                        }
+                        refreshAllProgressUI();
+                    } else {
+                        trackerState._cloudHydrated = true;
+                        persistProgressNow();
+                    }
+                    setAutoSaveStatus('saved', 'Tersimpan Otomatis');
+                }, (error) => {
+                    console.error('Firestore listener error:', error);
+                    setAutoSaveStatus('saved', 'Auto-Save Browser Aktif');
+                });
+            });
+        }
+
+        function updateTrackerUI() {
+            const dayDisplay = document.getElementById('current-day-display');
+            if (dayDisplay) dayDisplay.textContent = trackerState.day;
+            updateMissionStatsUI();
+
+            let totalMins = 0;
+            document.querySelectorAll('.daily-task').forEach(cb => {
+                cb.checked = !!trackerState.dailyTasks[cb.id];
+                if (cb.checked) totalMins += parseInt(cb.dataset.mins, 10);
+            });
+            const dailyBadge = document.getElementById('daily-score-badge');
+            if (dailyBadge) dailyBadge.textContent = `${totalMins} / 60 Menit`;
+
+            const notesEl = document.getElementById('reflection-notes');
+            if (notesEl && notesEl.value !== trackerState.notes) {
+                notesEl.value = trackerState.notes || '';
+            }
+
+            const checkedCount = Object.values(trackerState.assessments).filter(Boolean).length;
+            const totalCount = assessmentItems.length;
+            const pct = Math.round((checkedCount / totalCount) * 100);
+            const bar = document.getElementById('cefr-progress-bar');
+            if (bar) bar.style.width = `${pct}%`;
+
+            let levelLabel = "Level: A1/A2 Foundation";
+            if (checkedCount >= 11) levelLabel = "Level: B2 Upper-Intermediate Achieved!";
+            else if (checkedCount >= 8) levelLabel = "Level: B1+ → B2 Transition";
+            else if (checkedCount >= 5) levelLabel = "Level: B1 Functional";
+            else if (checkedCount >= 3) levelLabel = "Level: A2+ Solid";
+
+            const cefrBadge = document.getElementById('cefr-level-badge');
+            if (cefrBadge) cefrBadge.textContent = `${levelLabel} (${pct}%)`;
+        }
+
+        function changeDay(delta) {
+            const nextDay = Math.min(180, Math.max(1, trackerState.day + delta));
+            if (delta > 0) {
+                if (!trackerState.completedDays) trackerState.completedDays = {};
+                trackerState.completedDays[trackerState.day] = true;
+                trackerState.dailyTasks = {};
+                const weekdayName = dailyArchetypes[(trackerState.day - 1) % 7].weekday;
+                showToast(`Selamat! Misi ${weekdayName} (Hari ke-${trackerState.day}) tuntas & lanjut ke Hari ke-${nextDay}.`);
+            }
+            trackerState.day = nextDay;
+            selectedMissionDay = nextDay;
+            saveTrackerState();
+            updateTrackerUI();
+            populateMissionSelect();
+            renderWeeklyMonSunGrid();
+            renderMissionMap();
+            renderMissionBriefing();
+        }
+
+        function handleResetClick() {
+            const labelEl = document.getElementById('reset-btn-label');
+            if (!resetConfirmPending) {
+                resetConfirmPending = true;
+                if (labelEl) labelEl.textContent = 'Klik Lagi = Konfirmasi';
+                showToast('Klik tombol Reset sekali lagi dalam 4 detik untuk mengatur ulang seluruh data.');
+                clearTimeout(resetConfirmTimeout);
+                resetConfirmTimeout = setTimeout(() => {
+                    resetConfirmPending = false;
+                    if (labelEl) labelEl.textContent = 'Reset';
+                }, 4000);
+                return;
+            }
+
+            clearTimeout(resetConfirmTimeout);
+            resetConfirmPending = false;
+            if (labelEl) labelEl.textContent = 'Reset';
+            resetTrackerData();
+        }
+
+        function resetTrackerData() {
+            trackerState = { day: 1, dailyTasks: {}, completedDays: {}, assessments: {}, notes: '', dailyJournals: {}, _hydrated: true };
+            selectedMissionDay = 1;
+            saveTrackerState(false);
+            refreshAllProgressUI();
+            showToast('Data tracker & misi harian telah diatur ulang ke Hari ke-1.');
+        }
+
+        // Expose functions to global window scope for inline HTML handlers
+        window.selectMissionDay = selectMissionDay;
+        window.jumpToTodayWeekday = jumpToTodayWeekday;
+        window.jumpToActiveTrackerDay = jumpToActiveTrackerDay;
+        window.toggleMissionMap = toggleMissionMap;
+        window.toggleMissionComplete = toggleMissionComplete;
+        window.copyDailyAiPrompt = copyDailyAiPrompt;
+        window.handleDailyJournalInput = handleDailyJournalInput;
+        window.filterChapters = filterChapters;
+        window.filterRoadmap = filterRoadmap;
+        window.filterTools = filterTools;
+        window.copyProgressReport = copyProgressReport;
+        window.handleResetClick = handleResetClick;
+        window.changeDay = changeDay;
+
+        // ==========================================
+        // 11. APPLICATION INITIALIZATION
+        // ==========================================
+        function initApp() {
+            // Load local browser state immediately so standalone Chrome opens seamlessly
+            loadFromLocalStorage();
+
+            // Render static & dynamic pedagogical sections
+            renderChapters('all');
+            renderRoadmap('all', '');
+            renderKPIs();
+            renderTools('all');
+            renderTroubleshooting();
+            renderSelfAssessment();
+            updateTrackerUI();
+
+            // Render Daily Mission Engine (Senin - Minggu / Days 1-180)
+            const todayLabelEl = document.getElementById('today-weekday-label');
+            if (todayLabelEl) {
+                todayLabelEl.textContent = indonesianWeekdays[new Date().getDay()];
+            }
+            populateMissionSelect();
+            renderWeeklyMonSunGrid();
+            renderMissionMap();
+            renderMissionBriefing();
+
+            // Search input listener
+            const searchEl = document.getElementById('roadmap-search');
+            if (searchEl) {
+                searchEl.addEventListener('input', (e) => {
+                    renderRoadmap(currentPhase, e.target.value);
+                });
+            }
+
+            // Daily tasks listeners (Auto-Save on change)
+            document.querySelectorAll('.daily-task').forEach(cb => {
+                cb.addEventListener('change', (e) => {
+                    trackerState.dailyTasks[e.target.id] = e.target.checked;
+                    saveTrackerState(false);
+                    updateTrackerUI();
+                });
+            });
+
+            // Notes listener (Debounced Auto-Save while typing)
+            const notesEl = document.getElementById('reflection-notes');
+            if (notesEl) {
+                notesEl.addEventListener('input', (e) => {
+                    trackerState.notes = e.target.value;
+                    saveTrackerState(true);
+                });
+            }
+
+            // Mobile menu toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+                document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+                });
+            }
+
+            // Initialize Lucide icons
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+
+            // Initialize Cloud Auto-Save Sync (when hosted in cloud workspace)
+            initCloudPersistence();
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initApp);
+        } else {
+            initApp();
+        }
+    </script>
+</body>
+</html>

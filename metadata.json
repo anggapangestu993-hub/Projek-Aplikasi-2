@@ -1,0 +1,6 @@
+{
+  "name": "Mastering English: Panduan Strategis 180 Hari",
+  "description": "Aplikasi belajar Bahasa Inggris mandiri 180 hari (A1/A2 menuju B2) dengan Misi Harian Senin-Minggu, Timer 60 Menit, Flashcard SRS, Audio TTS, Roadmap 24 Minggu, dan Audit CEFR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
